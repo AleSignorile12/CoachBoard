@@ -8,7 +8,7 @@ final class Kid {
     var firstName: String = ""
     var lastName: String = ""
     var countryCode: String = "IT"
-    var birthDate: Date = Calendar.current.date(byAdding: .year, value: -10, to: .now) ?? .now
+    var birthDate: Date = BirthDate.yearsAgo(10)
     var parent1FirstName: String = ""
     var parent1LastName: String = ""
     var parent2FirstName: String = ""
@@ -65,9 +65,9 @@ final class Kid {
     }
 
     /// Goes up on the birthday itself (date only, ignoring the time of day saved with the birth date).
-    var age: Int { BirthdayReminders.age(born: birthDate, on: .now) }
+    var age: Int { BirthDate.age(born: birthDate, on: .now) }
 
-    var isBirthdayToday: Bool { !birthDateUnknown && BirthdayReminders.isBirthday(born: birthDate, on: .now) }
+    var isBirthdayToday: Bool { !birthDateUnknown && BirthDate.isBirthday(born: birthDate, on: .now) }
 
     var ageText: String {
         birthDateUnknown ? String(localized: "Age TBD") : String(localized: "\(age) years")
@@ -90,6 +90,9 @@ final class Kid {
         let tracked = FileKind.certifications.count
         return tracked == 0 ? 1 : Double(certificationCount) / Double(tracked)
     }
+
+    /// The age reached on the birthday in the given month's year (yyyymm).
+    func ageReached(in key: Int) -> Int { key / 100 - BirthDate.calendar.component(.year, from: birthDate) }
 
     /// True when the birthday falls in the given month (yyyymm).
     func hasBirthday(inMonth key: Int) -> Bool {
@@ -724,6 +727,19 @@ enum SelfCheck {
         assert(kid.parentPhones(.mother) == "091 1" && kid.parentPhones(.father).isEmpty)
         assert(KidField.decode(KidField.encode([.father, .firstName])) == [.firstName, .father] && KidField.decode("").isEmpty)
         assert(ParentRole.callURL("+385 91-123")?.absoluteString == "tel:+38591123" && ParentRole.callURL(" - ") == nil)
+        func day(_ y: Int, _ m: Int, _ d: Int, _ hour: Int = 12) -> Date {
+            BirthDate.calendar.date(from: DateComponents(year: y, month: m, day: d, hour: hour))!
+        }
+        // The time of day saved with a birth date never counts.
+        for hour in [0, 12, 23] {
+            let born = day(2016, 12, 21, hour)
+            assert(BirthDate.age(born: born, on: day(2026, 12, 20, 23)) == 9 && BirthDate.age(born: born, on: day(2026, 12, 21, 0)) == 10)
+            let next = WidgetSnapshot(birthdays: [.init(name: "A", birthDate: born)]).upcomingBirthdays(from: day(2026, 11, 30))[0]
+            assert(next.age == 10 && next.date == day(2026, 12, 21, 0))
+        }
+        let leap = day(2016, 2, 29)
+        assert(BirthDate.next(born: leap, from: day(2027, 1, 1)) == day(2027, 2, 28, 0) && BirthDate.age(born: leap, on: day(2027, 2, 28)) == 11)
+        assert(BirthDate.next(born: leap, from: day(2027, 3, 1)) == day(2028, 2, 29, 0) && !BirthDate.isBirthday(born: leap, on: day(2028, 2, 28)))
         assert(AppLanguage.allCases.count == 59 && AppLanguage.italian.flag == "🇮🇹")
     }
 }

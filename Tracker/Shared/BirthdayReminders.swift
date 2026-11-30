@@ -46,18 +46,13 @@ enum BirthdayReminders {
     }
 
     /// Reminders for the next two birthdays that are still in the future.
-    static func upcoming(for person: Person, after now: Date, calendar: Calendar = .current) -> [Reminder] {
-        let monthDay = calendar.dateComponents([.month, .day], from: person.birthDate)
-        var from = calendar.startOfDay(for: now).addingTimeInterval(-1)
+    static func upcoming(for person: Person, after now: Date, calendar: Calendar = BirthDate.calendar) -> [Reminder] {
+        var from = now
         var result: [Reminder] = []
         for _ in 0..<2 {
-            // 29 February falls back to 28 February in non-leap years.
-            guard let birthday = calendar.nextDate(after: from, matching: monthDay,
-                                                   matchingPolicy: .previousTimePreservingSmallerComponents) else { break }
-            from = birthday
-            // Calendar years only: the stored birth date also carries a time of day, which made
-            // "from birth to midnight of the birthday" one year short.
-            let age = calendar.component(.year, from: birthday) - calendar.component(.year, from: person.birthDate)
+            let birthday = BirthDate.next(born: person.birthDate, from: from, calendar: calendar)
+            from = calendar.date(byAdding: .day, value: 1, to: birthday) ?? birthday.addingTimeInterval(86_400)
+            let age = BirthDate.age(born: person.birthDate, on: birthday, calendar: calendar)
             let day = birthday.formatted(.dateTime.weekday(.wide).day().month(.wide))
             let name = person.firstName
             func at(_ daysBefore: Int, _ hour: Int) -> Date {
@@ -78,22 +73,5 @@ enum BirthdayReminders {
             ]
         }
         return result.filter { $0.date > now }
-    }
-
-    /// Age on a given day, by calendar date only (the birth date's time of day is ignored).
-    static func age(born: Date, on date: Date, calendar: Calendar = .current) -> Int {
-        let b = calendar.dateComponents([.year, .month, .day], from: born)
-        let d = calendar.dateComponents([.year, .month, .day], from: date)
-        let reached = (d.month ?? 0, d.day ?? 0) >= (b.month ?? 0, b.day ?? 0)
-        return (d.year ?? 0) - (b.year ?? 0) - (reached ? 0 : 1)
-    }
-
-    /// True on the birthday (29 February counts on 28 February in non-leap years).
-    static func isBirthday(born: Date, on date: Date, calendar: Calendar = .current) -> Bool {
-        let b = calendar.dateComponents([.month, .day], from: born)
-        let d = calendar.dateComponents([.year, .month, .day], from: date)
-        if b.month == d.month && b.day == d.day { return true }
-        let leapYear = calendar.range(of: .day, in: .year, for: date)?.count == 366
-        return b.month == 2 && b.day == 29 && !leapYear && d.month == 2 && d.day == 28
     }
 }

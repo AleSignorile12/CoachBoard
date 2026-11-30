@@ -105,11 +105,11 @@ private struct CoachForm: View {
                     .autocorrectionDisabled()
                 if coach.birthDate != nil {
                     DatePicker("Date of Birth",
-                               selection: Binding { coach.birthDate ?? .now } set: { coach.birthDate = $0 },
+                               selection: Binding { coach.birthDate ?? .now } set: { coach.birthDate = BirthDate.noon($0) },
                                in: ...Date.now, displayedComponents: .date)
                 } else {
                     Button("Add Date of Birth", systemImage: "birthday.cake") {
-                        coach.birthDate = Calendar.current.date(byAdding: .year, value: -30, to: .now)
+                        coach.birthDate = BirthDate.yearsAgo(30)
                     }
                 }
             }

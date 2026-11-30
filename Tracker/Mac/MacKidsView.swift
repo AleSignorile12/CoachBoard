@@ -44,8 +44,8 @@ struct MacKidsView: View {
                     MacStat(title: "Kids", symbol: "person.3", value: "\(kids.count)",
                             detail: String(localized: "\(nationalities.count) nationalities"))
                     MacStat(title: "Average Age", symbol: "birthday.cake",
-                            value: kids.isEmpty ? "—" : String(format: "%.1f", Double(kids.map(\.age).reduce(0, +)) / Double(kids.count)),
-                            detail: kids.isEmpty ? nil : String(localized: "from \(kids.map(\.age).min() ?? 0) to \(kids.map(\.age).max() ?? 0) years"))
+                            value: ages.isEmpty ? "—" : String(format: "%.1f", Double(knownAges.reduce(0, +)) / Double(knownAges.count)),
+                            detail: ages.isEmpty ? nil : String(localized: "from \(ages.first ?? 0) to \(ages.last ?? 0) years"))
                     MacStat(title: "Birthdays", symbol: "gift", value: "\(kids.filter { $0.hasBirthday(inMonth: month) }.count)",
                             detail: Month.title(month))
                 }
@@ -119,7 +119,9 @@ struct MacKidsView: View {
         .macPanel(padding: 12)
     }
 
-    private var ages: [Int] { Set(kids.filter { !$0.birthDateUnknown }.map(\.age)).sorted() }
+    /// The ages of the kids whose birth date is known (a "TBD" date is only a placeholder).
+    private var knownAges: [Int] { kids.filter { !$0.birthDateUnknown }.map(\.age) }
+    private var ages: [Int] { Set(knownAges).sorted() }
 
     /// What the table is sorted by, read from the clicked column (or the Sort menu).
     private var sortName: String {

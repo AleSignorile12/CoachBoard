@@ -121,7 +121,9 @@ On the iPhone, ML Kit downloads one model per language once, then translates wit
 
 `MacShell.swift` holds the window: the glass sidebar drawn over the page, its resize handle, the page headers with their actions, history for back and forward, and the panels that replace phone sheets. Each page (`MacOverview`, `MacKidsView`, `MacPaymentsView`, `MacCertificationsView`) uses SwiftUI `Table`. Everything else (profile, fees, calendar, translator, kid profiles) is the iPhone code, with small `#if targetEnvironment(macCatalyst)` changes where the Mac needs them. CocoaPods is linked for the iPhone only.
 
-### Birthday reminders (`Tracker/Shared/BirthdayReminders.swift`)
+### Ages and birthdays (`Tracker/Shared/Snapshot.swift`, `BirthdayReminders.swift`)
+
+`BirthDate` is the one place ages and birthdays are worked out, for the app, the reminders and the widgets. Only the calendar day counts, never the time of day saved with a birth date, and a 29 February birthday falls on 28 February in other years. A birth date is saved at noon, so travelling to another time zone usually doesn't move it.
 
 Reminders go out a week and two days before (at 10:00), then on the day at 00:00, 09:00 and 13:00. iOS keeps at most 64 pending notifications per app, so only the soonest 60 are scheduled, and the list is rebuilt whenever a name or birthday changes.
 
@@ -187,7 +189,7 @@ The plans a new club starts with:
 | Translation | Google ML Kit Translate (CocoaPods, iPhone), Apple Translation and MyMemory (Mac), Speech, AVSpeechSynthesizer |
 | Localization | String Catalogs, seven languages |
 | Reminders | UserNotifications |
-| Checks | `#if DEBUG` self-checks for months, seasons and fees, run at launch |
+| Checks | `#if DEBUG` self-checks for months, seasons, fees and ages, run at launch |
 
 ---
 
@@ -237,7 +239,7 @@ Pick the **Tracker** scheme and run on an iPhone, or pick **My Mac (Mac Catalyst
 
 ## Status: what is verified and what isn't
 
-The current build is 1.0 (9), on TestFlight for the iPhone and the Mac.
+The current build is 1.0 (10), on TestFlight for the iPhone and the Mac.
 
 **Verified**
 
@@ -245,20 +247,21 @@ The current build is 1.0 (9), on TestFlight for the iPhone and the Mac.
 - Earlier builds run on a real iPhone through TestFlight.
 - Earlier builds run on a Mac: the glass sidebar in a window and in full screen, resizing and hiding it, the tables, the header actions and the translator.
 - New in build 9, with tap tests in the iPhone simulator: marking a parent as mom, dad or not set, the phone number, choosing fields and kids, exporting, and everything still there after reopening the app. Data saved by build 8 opens with nothing lost.
-- The new CloudKit fields are in the production database.
+- New in build 10, ages: checked with 1.9 million combinations of birth date and day in 8 time zones. Updating from the older code in the iPhone simulator left the saved birth dates as they were. On the Mac, the ages in Overview and Kids were looked at with made-up kids.
+- Build 9's CloudKit fields are in the production database; build 10 adds none.
 - The screenshots come from builds filled with made-up kids, with iCloud turned off. The Mac ones are captured by the app itself, with the window buttons drawn on; the translation in the iPhone one comes from MyMemory, because ML Kit doesn't run in the simulator. The widget pictures are the real widget views drawn on a plain background, not photos of a Home or Lock Screen.
 
 **Not verified yet**
 
-- Build 9 on a real iPhone.
+- Builds 9 and 10 on a real iPhone, including the widgets on a Home Screen.
+- Changing a birth date by hand in build 10.
 - On the Mac, the new kid profile and Export List were only looked at, not clicked through.
 - iCloud sync between two devices, for the data and for the settings, including build 9's new fields.
 - The fee plans, registration switch, currency and extra charges from build 8: their screens were built and the Payments table was looked at, but they weren't tried by hand. An earlier version of this page said they had been checked on the Mac, which was wrong.
-- There is no unit test target. The month and fee maths is covered only by the debug self-checks.
+- There is no unit test target. The month, fee and age maths is covered only by the debug self-checks.
 
 **Known issues**
 
-- The Birthdays widget can show an age one year too low, because it counts the time of day saved with the birth date. The app itself shows the right age.
 - In the Mac Kids table, This Month doesn't count unpaid extra charges, so a kid can look paid when they aren't. Payments lists them.
 - In the smallest Mac window the Kids table's Name header is cut off.
 - At very large text sizes a long phone number is cut off in the profile.

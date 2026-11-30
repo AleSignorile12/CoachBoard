@@ -215,7 +215,9 @@ struct KidProfileSheet: View {
                         .textContentType(.familyName)
                     CountryPicker(code: $kid.countryCode)
                     if !kid.birthDateUnknown {
-                        DatePicker("Date of Birth", selection: $kid.birthDate, in: ...Date.now, displayedComponents: .date)
+                        DatePicker("Date of Birth",
+                                   selection: Binding { kid.birthDate } set: { kid.birthDate = BirthDate.noon($0) },
+                                   in: ...Date.now, displayedComponents: .date)
                     }
                     Toggle("Date of Birth TBD", isOn: $kid.birthDateUnknown.animation())
                     LabeledContent("Place of Birth") {

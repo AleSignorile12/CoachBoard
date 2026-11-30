@@ -183,7 +183,7 @@ struct MacOverview: View {
                         Spacer()
                         Text(kid.birthDate, format: .dateTime.day().month(.abbreviated))
                             .foregroundStyle(.secondary)
-                        Text("turns \(kid.age + (birthdayPassed(kid) ? 0 : 1))")
+                        Text("turns \(kid.ageReached(in: month))")
                             .font(.caption.weight(.semibold))
                             .padding(.horizontal, 8).padding(.vertical, 3)
                             .background(Color.brand.opacity(0.15), in: .capsule)
@@ -196,11 +196,6 @@ struct MacOverview: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .macPanel()
-    }
-
-    private func birthdayPassed(_ kid: Kid) -> Bool {
-        let calendar = Calendar.current
-        return calendar.component(.day, from: kid.birthDate) <= calendar.component(.day, from: .now)
     }
 
     private func empty(_ text: LocalizedStringKey) -> some View {
