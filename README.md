@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src=".github/screenshots/mac-overview-dark.png" width="49%" alt="Mac overview in dark mode: glass sidebar, this month's totals, who still has to pay, missing documents and birthdays">
-  <img src=".github/screenshots/mac-export-light.png" width="49%" alt="Export List on the Mac in light mode: the fields and the kids to include">
+  <img src=".github/screenshots/mac-certifications-light.png" width="49%" alt="Mac certifications table in light mode: one column per document, what is missing and each kid's progress">
 </p>
 
 ### On the iPhone
