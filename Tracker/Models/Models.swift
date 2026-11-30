@@ -20,6 +20,12 @@ final class Kid {
     /// Unused since registration became per season (see `PaymentEntry.registrationPaid`).
     /// Kept so older saved data still loads; `PaymentsView` moves any value over once.
     var registrationMonth: Int? = nil
+    // Added in build 9. The roles are a `ParentRole` raw value, empty until the coach picks one.
+    var birthPlace: String = ""
+    var parent1Role: String = ""
+    var parent1Phone: String = ""
+    var parent2Role: String = ""
+    var parent2Phone: String = ""
 
     // Optional because iCloud sync (CloudKit) requires every relationship to be optional.
     @Relationship(deleteRule: .cascade, inverse: \StoredFile.kid)
@@ -36,6 +42,27 @@ final class Kid {
     }
 
     var flag: String { Country.flag(countryCode) }
+
+    /// Both parents, each with the role the coach gave them (nil: not said yet). Anything not filled in is empty.
+    var parentDetails: [(role: ParentRole?, name: String, phone: String)] {
+        [(parent1Role, parent1FirstName, parent1LastName, parent1Phone),
+         (parent2Role, parent2FirstName, parent2LastName, parent2Phone)]
+            .map { role, first, last, phone in
+                let name = [first, last].map { $0.trimmingCharacters(in: .whitespaces) }
+                    .filter { !$0.isEmpty }.joined(separator: " ")
+                return (ParentRole(rawValue: role), name, phone.trimmingCharacters(in: .whitespaces))
+            }
+    }
+
+    /// The names of the parents with this role (two when both have it), or of those with no role yet.
+    func parentNames(_ role: ParentRole?) -> String {
+        parentDetails.filter { $0.role == role }.map(\.name).filter { !$0.isEmpty }.joined(separator: ", ")
+    }
+
+    /// Their phone numbers, in the same order.
+    func parentPhones(_ role: ParentRole?) -> String {
+        parentDetails.filter { $0.role == role }.map(\.phone).filter { !$0.isEmpty }.joined(separator: ", ")
+    }
 
     /// Goes up on the birthday itself (date only, ignoring the time of day saved with the birth date).
     var age: Int { BirthdayReminders.age(born: birthDate, on: .now) }
@@ -566,6 +593,26 @@ final class PaymentEntry {
     func updateAmounts() { fee = fee }
 }
 
+/// Who a parent is to the kid. The raw values are saved: never change them.
+enum ParentRole: String, CaseIterable, Identifiable {
+    case mother, father
+
+    var id: String { rawValue }
+    var title: String {
+        switch self {
+        case .mother: String(localized: "Mom")
+        case .father: String(localized: "Dad")
+        }
+    }
+
+    /// A link that calls the number, nil when there's no digit in it.
+    static func callURL(_ phone: String) -> URL? {
+        let digits = phone.filter { $0.isASCII && $0.isNumber }
+        guard !digits.isEmpty else { return nil }
+        return URL(string: "tel:\(phone.trimmingCharacters(in: .whitespaces).hasPrefix("+") ? "+" : "")\(digits)")
+    }
+}
+
 enum KidSort: String, CaseIterable, Identifiable {
     case name, age, nationality, newest
 
@@ -665,6 +712,18 @@ enum SelfCheck {
         assert(Country.flag("it") == "🇮🇹")
         assert(TrainingDays.decode("3,5") == [3, 5] && TrainingDays.decode("") == [] && TrainingDays.decode("9,x,2") == [2])
         assert(TrainingDays.encode([5, 3]) == "3,5")
+        let kid = Kid()
+        kid.parent1FirstName = "Ana "
+        kid.parent1LastName = "Babić"
+        kid.parent2FirstName = "Ivo"
+        assert(kid.parentNames(nil) == "Ana Babić, Ivo" && kid.parentNames(.mother).isEmpty)
+        kid.parent1Role = "mother"
+        kid.parent2Role = "father"
+        assert(kid.parentNames(.mother) == "Ana Babić" && kid.parentNames(.father) == "Ivo" && kid.parentNames(nil).isEmpty)
+        kid.parent1Phone = " 091 1 "
+        assert(kid.parentPhones(.mother) == "091 1" && kid.parentPhones(.father).isEmpty)
+        assert(KidField.decode(KidField.encode([.father, .firstName])) == [.firstName, .father] && KidField.decode("").isEmpty)
+        assert(ParentRole.callURL("+385 91-123")?.absoluteString == "tel:+38591123" && ParentRole.callURL(" - ") == nil)
         assert(AppLanguage.allCases.count == 59 && AppLanguage.italian.flag == "🇮🇹")
     }
 }

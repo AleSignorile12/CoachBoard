@@ -36,6 +36,8 @@ struct MacKidsView: View {
             VStack(alignment: .leading, spacing: 22) {
                 MacPageHeader(title: "Kids") {
                     MacSearchField(prompt: "Search by name, country or parent", text: $search)
+                    MacHeaderButton(title: "Export List", symbol: "doc.text") { modals.present(ExportListSheet()) }
+                        .disabled(kids.isEmpty)
                     MacHeaderButton(title: "Add Kid", symbol: "plus", prominent: true, action: add)
                 }
                 MacStatRow {

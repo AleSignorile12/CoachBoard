@@ -15,8 +15,16 @@
   <img src=".github/screenshots/mac-payments-dark.png" width="49%" alt="Mac payments table in dark mode">
 </p>
 <p align="center">
-  <img src=".github/screenshots/mac-kids-light.png" width="49%" alt="Mac kids table in light mode, with sort and filter chips">
+  <img src=".github/screenshots/mac-kids-light.png" width="49%" alt="Mac kids table in light mode, with sort and filter chips and the Export List button">
   <img src=".github/screenshots/mac-kids-dark.png" width="49%" alt="Mac kids table in dark mode">
+</p>
+<p align="center">
+  <img src=".github/screenshots/mac-parents-light.png" width="49%" alt="A kid's profile on the Mac in light mode: place of birth, then mom and dad with names and phone numbers">
+  <img src=".github/screenshots/mac-parents-dark.png" width="49%" alt="A kid's profile on the Mac in dark mode">
+</p>
+<p align="center">
+  <img src=".github/screenshots/mac-export-light.png" width="49%" alt="Export List on the Mac in light mode: the fields and the kids to include">
+  <img src=".github/screenshots/mac-export-dark.png" width="49%" alt="Export List on the Mac in dark mode">
 </p>
 <p align="center">
   <img src=".github/screenshots/mac-certifications-light.png" width="49%" alt="Mac certifications table in light mode: one column per document">
@@ -27,14 +35,22 @@
 
 <p align="center">
   <img src=".github/screenshots/kids.png" width="19%" alt="Kids: the team with flags, ages and nationalities, glass cards over a basketball court, search at the bottom">
-  <img src=".github/screenshots/payments.png" width="19%" alt="Payments: collected and missing this month, with fees and registrations">
+  <img src=".github/screenshots/parents.png" width="19%" alt="A kid's profile: place of birth, then mom and dad with names, phone numbers and a call button">
+  <img src=".github/screenshots/export.png" width="19%" alt="Export List: the fields and the kids to put in the PDF">
+  <img src=".github/screenshots/payments.png" width="19%" alt="Payments: collected and missing this month, with fees, registrations and extra charges">
   <img src=".github/screenshots/certs.png" width="19%" alt="Certifications: how many documents each kid has handed in">
-  <img src=".github/screenshots/translator.png" width="19%" alt="Translator: Italian to Croatian, with saved phrases">
-  <img src=".github/screenshots/kids-dark.png" width="19%" alt="Kids in dark mode">
 </p>
 <p align="center">
+  <img src=".github/screenshots/translator.png" width="19%" alt="Translator: a sentence from Italian to Croatian">
+  <img src=".github/screenshots/kids-dark.png" width="19%" alt="Kids in dark mode">
   <img src=".github/screenshots/widgets.png" width="19%" alt="Widgets: next birthdays, this month's payments and the next practice, in small and medium sizes">
-  <img src=".github/screenshots/report.png" width="26%" alt="Monthly PDF report: totals, payments and the practice log">
+</p>
+
+### The PDFs
+
+<p align="center">
+  <img src=".github/screenshots/kids-list.png" width="62%" alt="Kids list PDF with every field on: name, surname, date and place of birth, mother and father with their phone numbers">
+  <img src=".github/screenshots/report.png" width="31%" alt="Monthly PDF report: totals, payments and the practice log">
 </p>
 
 <sub>The kids and the coach in the screenshots are made up.</sub>
@@ -67,12 +83,13 @@
 Four tabs on the iPhone:
 
 1. **Translator.** Type or say a sentence and translate it between any of the 59 languages ML Kit knows, offline once both languages are downloaded. The microphone turns speech into text in the source language. **Read Aloud** speaks the translation in the right voice, and the star keeps it in **Saved Phrases** for the next practice.
-2. **Kids.** Every kid with their flag, age, parents and notes. Sort by name, age, nationality or newest, filter by nationality, and search by name or country from the field at the bottom. A cake shows next to anyone with a birthday this month.
+2. **Kids.** Every kid with their flag, age, place of birth, parents and notes. Each parent is marked as mom or dad, like a label in Contacts, with a phone number to call. Sort by name, age, nationality or newest, filter by nationality, and search by name or country from the field at the bottom. A cake shows next to anyone with a birthday this month.
 3. **Payments.** One list per month: tick who paid. Still to pay stays on top, paid goes to the bottom, each group A–Z. Each kid is on a fee plan, can owe the season's registration, and can have extra charges like a kit or a tournament, each ticked on its own. The card at the top shows what's collected, what's missing and the total.
 4. **Certifications.** The documents each kid has to hand in: by default a medical certificate, an ID copy and a registration form. Any of them can be switched off and new ones added with their own name. A ring shows how many are in, and the top card says how many kids are complete.
 
 Also:
 
+- **Export List.** The team as a PDF table, from the document button in Kids. Pick the fields (name, surname, date and place of birth, mother and father, and their phone numbers, which are off until you tick them), the kids to include and English or Italian. The fields you pick are remembered; every kid is ticked each time. A parent who isn't marked as mom or dad is listed under the table instead of being guessed.
 - **Reports.** A PDF of the month (payments, extra charges and practice log) or of the whole season (every kid, month by month), from the Report menu in Payments. The report can be in English or Italian, whatever language the app is in. Quick Look opens it with the share button, for Mail, WhatsApp, Files or printing.
 - **Widgets.** Next Birthdays, Payments (who paid this month, and who is still to pay) and Next Practice (with the week's training days), in small and medium sizes on the Home Screen and on the Lock Screen.
 - **iCloud sync.** Kids, payments, files and the practice log are saved in the coach's iCloud, so they come back after deleting the app and stay the same on the iPhone and the Mac. The club settings (fee plans, registration, season, currency, documents, training days, sport, report language) sync too.
@@ -91,7 +108,7 @@ The same app, built with Mac Catalyst and laid out for a big window instead of s
 
 - **A floating glass sidebar** with Overview, Kids, Certifications, Payments, Translator and the practice calendar, and the coach's profile at the bottom. Drag its edge to make it wider or narrower; drag it far enough and it hides. The button at its top (or ⌃⌘S) shows and hides it, in a window and in full screen.
 - **Overview.** This month at a glance: kids, money collected and missing, complete documents, the next practice, who still has to pay (tick them right there), missing documents and this month's birthdays.
-- **Tables.** Kids, Payments and Certifications are sortable tables. One click opens a kid. Right-click a row for more, like changing the fee plan or adding a charge to several kids at once. Kids has sort, nationality and age filters in plain sight, and ⌘F searches.
+- **Tables.** Kids, Payments and Certifications are sortable tables. One click opens a kid. Kids has the same Export List as the iPhone. Right-click a row for more, like changing the fee plan or adding a charge to several kids at once. Kids has sort, nationality and age filters in plain sight, and ⌘F searches.
 - **Back and forward** arrows by each page title (⌘[ and ⌘]), like in Finder.
 - **Sheets open as panels** over the window, closed with Esc or a click outside.
 - **Translator.** Apple's own translator for the languages it has, and MyMemory online for the rest, Croatian included (ML Kit isn't available on the Mac).
@@ -102,7 +119,7 @@ The same app, built with Mac Catalyst and laid out for a big window instead of s
 
 ### Data (`Tracker/Models/Models.swift`)
 
-SwiftData models: `Kid`, `Coach`, `StoredFile`, `PaymentEntry`, `ExtraCharge` and `PracticeDay`. A kid owns their files and payment entries, a payment entry owns its extra charges, and deleting one deletes what it owns. Files are stored as external data, so big scans don't slow the database down. New fields are only ever added with defaults, so updates never lose saved data.
+SwiftData models: `Kid`, `Coach`, `StoredFile`, `PaymentEntry`, `ExtraCharge` and `PracticeDay`. A kid owns their files and payment entries, a payment entry owns its extra charges, and deleting one deletes what it owns. Files are stored as external data, so big scans don't slow the database down. New fields are only ever added with defaults, so an update keeps the data already saved.
 
 ### iCloud (`Tracker/TrackerApp.swift`, `Tracker/Shared/SettingsSync.swift`)
 
@@ -110,9 +127,9 @@ The same store is mirrored to the coach's private CloudKit database. CloudKit ne
 
 The club settings live in `UserDefaults` (read with `@AppStorage`). `SettingsSync` copies them to iCloud's key-value store and back, so a new Mac picks up the iPhone's fees and season. Device preferences (app language, Face ID lock, translator languages) stay on each device.
 
-### Payments and reports (`Tracker/Payments/`)
+### Payments, reports and the kids list (`Tracker/Payments/`, `Tracker/Kids/ExportListSheet.swift`)
 
-A month is a list of `PaymentEntry` rows, one per kid on the team that month. An empty month offers the latest earlier list as a template, keeping each kid's last plan. Each row keeps the plan together with the amounts it had when it was set (`id|amount|registration|name`), so changing a plan later doesn't rewrite past months. Extra charges are separate `ExtraCharge` rows under the entry, each paid on its own. `Report.swift` builds the PDFs from SwiftUI views with `ImageRenderer`, one A4 page at a time, and splits long tables across pages, repeating the header row. Strings and dates are looked up in the report's language, not the app's.
+A month is a list of `PaymentEntry` rows, one per kid on the team that month. An empty month offers the latest earlier list as a template, keeping each kid's last plan. Each row keeps the plan together with the amounts it had when it was set (`id|amount|registration|name`), so changing a plan later doesn't rewrite past months. Extra charges are separate `ExtraCharge` rows under the entry, each paid on its own. `Report.swift` builds the PDFs from SwiftUI views with `ImageRenderer`, one A4 page at a time, and splits long tables across pages, repeating the header row. Strings and dates are looked up in the report's language, not the app's. `ExportListSheet` picks what goes in the kids list, which `Report.swift` draws in landscape, with columns sized for the chosen fields and rows as tall as their measured text (up to four lines).
 
 ### Widgets (`TrackerWidget/`, `Tracker/Shared/WidgetData.swift`)
 
@@ -168,7 +185,8 @@ The plans a new club starts with:
 
 ## Privacy
 
-- Kids, payments, files and notes are stored on the coach's devices with SwiftData and, when the coach is signed in to iCloud, in their own private iCloud database. Nobody else can read it, including the developer.
+- Kids, their parents' names and phone numbers, payments, files and notes are stored on the coach's devices with SwiftData and, when the coach is signed in to iCloud, in their own private iCloud database. Nobody else can read it, including the developer.
+- An exported list or report is an ordinary PDF: once the coach shares it, it's out of the app's hands. Phone numbers are only in it when ticked.
 - On the iPhone, translation models run on the device; the only network use is downloading a language model when you ask for it.
 - On the Mac, languages Apple's translator doesn't have (Croatian among them) are sent to MyMemory (api.mymemory.translated.net) to be translated. Only the text being translated is sent, with no account.
 - Speech for the microphone is recognised on the device when the language supports it; otherwise Apple's speech recognition handles it.
@@ -206,7 +224,7 @@ CoachBoard/
 │   ├── Models/               SwiftData models, fee plans, months and seasons
 │   ├── Onboarding/           Welcome tour
 │   ├── Translator/           Translator, speech input, practice calendar, coach profile
-│   ├── Kids/                 Team list and kid profiles
+│   ├── Kids/                 Team list, kid profiles, list export
 │   ├── Payments/             Monthly lists, fee plans, extra charges, PDF reports
 │   ├── Certifications/       Documents per kid, which documents to track
 │   ├── Mac/                  Mac window: glass sidebar, overview and tables
@@ -241,17 +259,30 @@ Pick the **Tracker** scheme and run on an iPhone, or pick **My Mac (Mac Catalyst
 
 ## Status: what is verified and what isn't
 
+The current build is 1.0 (9), on TestFlight for the iPhone and the Mac.
+
 **Verified**
 
-- The full app builds for iPhone and for the Mac, and runs on a real iPhone through TestFlight.
-- The Mac app runs on a Mac: the glass sidebar in a window and in full screen, resizing and hiding it, the tables, the header actions and the translator.
-- The screenshots come from builds filled with made-up kids, with iCloud turned off.
+- The full app builds for iPhone and for the Mac.
+- Earlier builds run on a real iPhone through TestFlight.
+- Earlier builds run on a Mac: the glass sidebar in a window and in full screen, resizing and hiding it, the tables, the header actions and the translator.
+- New in build 9, with tap tests in the iPhone simulator: marking a parent as mom, dad or not set, the phone number, choosing fields and kids, exporting, and everything still there after reopening the app. Data saved by build 8 opens with nothing lost.
+- The new CloudKit fields are in the production database.
+- The screenshots come from builds filled with made-up kids, with iCloud turned off. The Mac ones are captured by the app itself, with the window buttons drawn on; the translation in the iPhone one comes from MyMemory, because ML Kit doesn't run in the simulator.
 
 **Not verified yet**
 
-- iCloud sync between two devices, for the data and for the settings.
-- The new fee plans, registration switch, currency and extra charges were checked on the Mac; on the iPhone only in the build.
+- Build 9 on a real iPhone.
+- On the Mac, the new kid profile and Export List were only looked at, not clicked through.
+- iCloud sync between two devices, for the data and for the settings, including build 9's new fields.
+- The fee plans, registration switch, currency and extra charges from build 8: their screens were built and the Payments table was looked at, but they weren't tried by hand. An earlier version of this page said they had been checked on the Mac, which was wrong.
 - There is no unit test target. The month and fee maths is covered only by the debug self-checks.
+
+**Known issues**
+
+- In the Mac Kids table, This Month doesn't count unpaid extra charges, so a kid can look paid when they aren't. Payments lists them.
+- In the smallest Mac window the Kids table's Name header is cut off.
+- At very large text sizes a long phone number is cut off in the profile.
 
 ---
 

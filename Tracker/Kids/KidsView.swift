@@ -10,6 +10,7 @@ struct KidsView: View {
     @FocusState private var searching: Bool
     @AppStorage("kidSort") private var sort: KidSort = .name
     @State private var nationality: String?
+    @State private var exporting = false
 
     private var results: [Kid] {
         sort.sorted(kids.filter { kid in
@@ -57,11 +58,16 @@ struct KidsView: View {
             .navigationTitle("Kids")
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) { sortMenu }
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("Export List", systemImage: "doc.text") { exporting = true }
+                        .disabled(kids.isEmpty)
+                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Add Kid", systemImage: "plus", action: add)
                         .popButton()
                 }
             }
+            .sheet(isPresented: $exporting) { ExportListSheet() }
             .sheet(item: $selected) { KidProfileSheet(kid: $0, isNew: false) }
             .sheet(item: $newKid) { KidProfileSheet(kid: $0, isNew: true) }
         }
@@ -212,6 +218,11 @@ struct KidProfileSheet: View {
                         DatePicker("Date of Birth", selection: $kid.birthDate, in: ...Date.now, displayedComponents: .date)
                     }
                     Toggle("Date of Birth TBD", isOn: $kid.birthDateUnknown.animation())
+                    LabeledContent("Place of Birth") {
+                        TextField("City", text: $kid.birthPlace)
+                            .textContentType(.addressCity)
+                            .multilineTextAlignment(.trailing)
+                    }
                 }
 
                 Section("Allergies or Notes") {
@@ -220,13 +231,13 @@ struct KidProfileSheet: View {
                 }
 
                 Section("Parent 1 · Optional") {
-                    TextField("First Name", text: $kid.parent1FirstName)
-                    TextField("Last Name", text: $kid.parent1LastName)
+                    ParentFields(role: $kid.parent1Role, firstName: $kid.parent1FirstName,
+                                 lastName: $kid.parent1LastName, phone: $kid.parent1Phone)
                 }
 
                 Section("Parent 2 · Optional") {
-                    TextField("First Name", text: $kid.parent2FirstName)
-                    TextField("Last Name", text: $kid.parent2LastName)
+                    ParentFields(role: $kid.parent2Role, firstName: $kid.parent2FirstName,
+                                 lastName: $kid.parent2LastName, phone: $kid.parent2Phone)
                 }
 
                 Section {
@@ -250,6 +261,8 @@ struct KidProfileSheet: View {
                     }
                 }
             }
+            // The phone keypad has no return key to close it.
+            .scrollDismissesKeyboard(.immediately)
             .documentPicker(picker) { kind, name, data in
                 context.storeFile(kind, name: name, data: data, kid: kid)
             }
@@ -287,5 +300,81 @@ struct KidProfileSheet: View {
         .onDisappear {
             if deleteOnClose { context.delete(kid) }
         }
+    }
+}
+
+/// A parent in the kid's profile, laid out like Contacts: the label on the left (Mom or Dad, tapped to change it),
+/// the name and the phone number on the right.
+private struct ParentFields: View {
+    @Binding var role: String
+    @Binding var firstName: String
+    @Binding var lastName: String
+    @Binding var phone: String
+    @ScaledMetric private var labelWidth: CGFloat = 88
+
+    private var parent: ParentRole? { ParentRole(rawValue: role) }
+
+    var body: some View {
+        row {
+            roleMenu
+        } field: {
+            TextField("First Name", text: $firstName)
+        }
+        row {
+            // The name's second line: same label as the one above.
+            Color.clear.frame(height: 1).accessibilityHidden(true)
+        } field: {
+            TextField("Last Name", text: $lastName)
+        }
+        row {
+            Text("Phone").foregroundStyle(.secondary).accessibilityHidden(true)
+        } field: {
+            TextField("Phone", text: $phone)
+                .textContentType(.telephoneNumber)
+                .keyboardType(.phonePad)
+            if let url = ParentRole.callURL(phone) {
+                Link(destination: url) { Image(systemName: "phone.fill") }
+                    .buttonStyle(.borderless)
+                    .accessibilityLabel("Call")
+            }
+        }
+    }
+
+    /// Nothing is picked until the coach says who it is: the exported list never guesses.
+    private var roleMenu: some View {
+        Menu {
+            Picker("Mom or Dad", selection: $role) {
+                ForEach(ParentRole.allCases) { Text($0.title).tag($0.rawValue) }
+                Text("Not Set").tag("")
+            }
+            .pickerStyle(.inline)
+            .labelsHidden()
+        } label: {
+            HStack(spacing: 4) {
+                Text(parent?.title ?? String(localized: "Choose"))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                Image(systemName: "chevron.down")
+                    .font(.caption2.weight(.bold))
+            }
+            .foregroundStyle(Color.brand)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .contentShape(.rect)
+        }
+        .menuIndicator(.hidden)
+        .buttonStyle(.plain)
+        .accessibilityLabel("Mom or Dad")
+        .accessibilityValue(parent?.title ?? String(localized: "Not Set"))
+    }
+
+    private func row(@ViewBuilder label: () -> some View, @ViewBuilder field: () -> some View) -> some View {
+        HStack(spacing: 12) {
+            label()
+                .frame(width: labelWidth, alignment: .leading)
+            Divider()
+            field()
+        }
+        // The lines between the rows start at the fields, under the label they stop.
+        .alignmentGuide(.listRowSeparatorLeading) { _ in labelWidth + 12 }
     }
 }
