@@ -20,6 +20,17 @@
   <img src=".github/screenshots/translator.png" width="24%" alt="Translator in light mode: a sentence from Italian to Croatian">
 </p>
 
+### Widgets
+
+<p align="center">
+  <img src=".github/screenshots/widget-birthdays.png" width="49%" alt="Birthdays widget in dark mode, small and medium: the next birthdays, in how many days and the age they turn">
+  <img src=".github/screenshots/widget-payments.png" width="49%" alt="Payments widget in dark mode, small and medium: 7 of 10 paid and who still has to pay">
+</p>
+<p align="center">
+  <img src=".github/screenshots/widget-practice.png" width="49%" alt="Next Practice widget in light mode, small and medium: the next training day and the week">
+  <img src=".github/screenshots/widget-lock.png" width="49%" alt="Lock Screen widgets: birthdays, payments and next practice, inline, circular and rectangular">
+</p>
+
 <sub>The kids and the coach in the screenshots are made up.</sub>
 
 - **Platforms:** iPhone (iOS 26.0+, with Home Screen and Lock Screen widgets) and Mac (macOS 26+, Mac Catalyst). One app for both, with the same data through iCloud.
@@ -235,7 +246,7 @@ The current build is 1.0 (9), on TestFlight for the iPhone and the Mac.
 - Earlier builds run on a Mac: the glass sidebar in a window and in full screen, resizing and hiding it, the tables, the header actions and the translator.
 - New in build 9, with tap tests in the iPhone simulator: marking a parent as mom, dad or not set, the phone number, choosing fields and kids, exporting, and everything still there after reopening the app. Data saved by build 8 opens with nothing lost.
 - The new CloudKit fields are in the production database.
-- The screenshots come from builds filled with made-up kids, with iCloud turned off. The Mac ones are captured by the app itself, with the window buttons drawn on; the translation in the iPhone one comes from MyMemory, because ML Kit doesn't run in the simulator.
+- The screenshots come from builds filled with made-up kids, with iCloud turned off. The Mac ones are captured by the app itself, with the window buttons drawn on; the translation in the iPhone one comes from MyMemory, because ML Kit doesn't run in the simulator. The widget pictures are the real widget views drawn on a plain background, not photos of a Home or Lock Screen.
 
 **Not verified yet**
 
@@ -247,6 +258,7 @@ The current build is 1.0 (9), on TestFlight for the iPhone and the Mac.
 
 **Known issues**
 
+- The Birthdays widget can show an age one year too low, because it counts the time of day saved with the birth date. The app itself shows the right age.
 - In the Mac Kids table, This Month doesn't count unpaid extra charges, so a kid can look paid when they aren't. Payments lists them.
 - In the smallest Mac window the Kids table's Name header is cut off.
 - At very large text sizes a long phone number is cut off in the profile.
