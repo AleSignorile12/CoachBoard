@@ -7,50 +7,21 @@
 ### On the Mac
 
 <p align="center">
-  <img src=".github/screenshots/mac-overview-light.png" width="49%" alt="Mac overview in light mode: glass sidebar, this month's totals, who still has to pay, missing documents and birthdays">
-  <img src=".github/screenshots/mac-overview-dark.png" width="49%" alt="Mac overview in dark mode">
+  <img src=".github/screenshots/mac-overview-dark.png" width="49%" alt="Mac overview in dark mode: glass sidebar, this month's totals, who still has to pay, missing documents and birthdays">
+  <img src=".github/screenshots/mac-kids-dark.png" width="49%" alt="Mac kids table in dark mode, with sort and filter chips and the Export List button">
 </p>
 <p align="center">
   <img src=".github/screenshots/mac-payments-light.png" width="49%" alt="Mac payments table in light mode: fee plan, registration, extra charges and total per kid">
-  <img src=".github/screenshots/mac-payments-dark.png" width="49%" alt="Mac payments table in dark mode">
-</p>
-<p align="center">
-  <img src=".github/screenshots/mac-kids-light.png" width="49%" alt="Mac kids table in light mode, with sort and filter chips and the Export List button">
-  <img src=".github/screenshots/mac-kids-dark.png" width="49%" alt="Mac kids table in dark mode">
-</p>
-<p align="center">
-  <img src=".github/screenshots/mac-parents-light.png" width="49%" alt="A kid's profile on the Mac in light mode: place of birth, then mom and dad with names and phone numbers">
-  <img src=".github/screenshots/mac-parents-dark.png" width="49%" alt="A kid's profile on the Mac in dark mode">
-</p>
-<p align="center">
   <img src=".github/screenshots/mac-export-light.png" width="49%" alt="Export List on the Mac in light mode: the fields and the kids to include">
-  <img src=".github/screenshots/mac-export-dark.png" width="49%" alt="Export List on the Mac in dark mode">
-</p>
-<p align="center">
-  <img src=".github/screenshots/mac-certifications-light.png" width="49%" alt="Mac certifications table in light mode: one column per document">
-  <img src=".github/screenshots/mac-certifications-dark.png" width="49%" alt="Mac certifications table in dark mode">
 </p>
 
 ### On the iPhone
 
 <p align="center">
-  <img src=".github/screenshots/kids.png" width="19%" alt="Kids: the team with flags, ages and nationalities, glass cards over a basketball court, search at the bottom">
-  <img src=".github/screenshots/parents.png" width="19%" alt="A kid's profile: place of birth, then mom and dad with names, phone numbers and a call button">
-  <img src=".github/screenshots/export.png" width="19%" alt="Export List: the fields and the kids to put in the PDF">
-  <img src=".github/screenshots/payments.png" width="19%" alt="Payments: collected and missing this month, with fees, registrations and extra charges">
-  <img src=".github/screenshots/certs.png" width="19%" alt="Certifications: how many documents each kid has handed in">
-</p>
-<p align="center">
-  <img src=".github/screenshots/translator.png" width="19%" alt="Translator: a sentence from Italian to Croatian">
-  <img src=".github/screenshots/kids-dark.png" width="19%" alt="Kids in dark mode">
-  <img src=".github/screenshots/widgets.png" width="19%" alt="Widgets: next birthdays, this month's payments and the next practice, in small and medium sizes">
-</p>
-
-### The PDFs
-
-<p align="center">
-  <img src=".github/screenshots/kids-list.png" width="62%" alt="Kids list PDF with every field on: name, surname, date and place of birth, mother and father with their phone numbers">
-  <img src=".github/screenshots/report.png" width="31%" alt="Monthly PDF report: totals, payments and the practice log">
+  <img src=".github/screenshots/kids-dark.png" width="24%" alt="Kids in dark mode: the team with flags, ages and nationalities, glass cards over a basketball court">
+  <img src=".github/screenshots/payments-dark.png" width="24%" alt="Payments in dark mode: collected and missing this month, with fees, registrations and extra charges">
+  <img src=".github/screenshots/parents.png" width="24%" alt="A kid's profile in light mode: place of birth, then mom and dad with names, phone numbers and a call button">
+  <img src=".github/screenshots/translator.png" width="24%" alt="Translator in light mode: a sentence from Italian to Croatian">
 </p>
 
 <sub>The kids and the coach in the screenshots are made up.</sub>
