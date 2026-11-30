@@ -8,10 +8,6 @@
 
 <p align="center">
   <img src=".github/screenshots/mac-overview-dark.png" width="49%" alt="Mac overview in dark mode: glass sidebar, this month's totals, who still has to pay, missing documents and birthdays">
-  <img src=".github/screenshots/mac-kids-dark.png" width="49%" alt="Mac kids table in dark mode, with sort and filter chips and the Export List button">
-</p>
-<p align="center">
-  <img src=".github/screenshots/mac-payments-light.png" width="49%" alt="Mac payments table in light mode: fee plan, registration, extra charges and total per kid">
   <img src=".github/screenshots/mac-export-light.png" width="49%" alt="Export List on the Mac in light mode: the fields and the kids to include">
 </p>
 
