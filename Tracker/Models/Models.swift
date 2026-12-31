@@ -38,7 +38,7 @@ final class Kid {
 
     var fullName: String {
         let name = "\(firstName) \(lastName)".trimmingCharacters(in: .whitespaces)
-        return name.isEmpty ? String(localized: "New Kid") : name
+        return name.isEmpty ? String(localized: "New Athlete") : name
     }
 
     var flag: String { Country.flag(countryCode) }

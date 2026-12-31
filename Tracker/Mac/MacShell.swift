@@ -201,7 +201,7 @@ private struct MacSidebar: View {
 
     @ViewBuilder private var teamRows: some View {
         row("Overview", "square.grid.2x2", .overview)
-        row("Kids", "person.3", .kids, badge: kids.count)
+        row("Athletes", "person.3", .kids, badge: kids.count)
         row("Certifications", "checkmark.seal", .certifications, badge: incomplete)
     }
 

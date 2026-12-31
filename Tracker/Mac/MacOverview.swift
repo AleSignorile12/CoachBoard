@@ -73,20 +73,20 @@ struct MacOverview: View {
     private var stats: some View {
         // All five numbers in one row, sharing the full width as the window grows.
         LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 20), count: 5), spacing: 20) {
-            MacStat(title: "Kids", symbol: "person.3", value: "\(kids.count)",
+            MacStat(title: "Athletes", symbol: "person.3", value: "\(kids.count)",
                     detail: String(localized: "\(Set(kids.map(\.countryCode)).count) nationalities"))
-                .macOpens("Open Kids") { section = .kids }
+                .macOpens("Open Athletes") { section = .kids }
             MacStat(title: "Collected", symbol: Money.icon, value: collected.euros,
                     detail: String(localized: "of \(total.euros) in \(Month.title(month))"),
                     color: .brand, progress: total == 0 ? 0 : Double(collected) / Double(total))
                 .macOpens("Open Payments") { section = .payments }
             MacStat(title: "Missing", symbol: "hourglass", value: (total - collected).euros,
-                    detail: String(localized: "\(unpaid.count) kids still to pay"),
+                    detail: String(localized: "\(unpaid.count) athletes still to pay"),
                     color: total == collected ? .secondary : .orange)
                 .macOpens("Open Payments") { section = .payments }
             MacStat(title: "Certifications", symbol: "checkmark.seal",
                     value: "\(kids.count - incomplete.count)/\(kids.count)",
-                    detail: String(localized: "kids with every document"),
+                    detail: String(localized: "athletes with every document"),
                     progress: kids.isEmpty ? 0 : Double(kids.count - incomplete.count) / Double(kids.count))
                 .macOpens("Open Certifications") { section = .certifications }
             MacStat(title: "Next Practice", symbol: "calendar",
@@ -142,7 +142,7 @@ struct MacOverview: View {
             MacPanelHeader(title: String(localized: "Missing Documents"), symbol: "doc.badge.clock",
                            action: ("Open Certifications", { section = .certifications }))
             if kids.isEmpty {
-                empty("No kids yet.")
+                empty("No athletes yet.")
             } else if incomplete.isEmpty {
                 empty("Every document is in. ✅")
             } else {

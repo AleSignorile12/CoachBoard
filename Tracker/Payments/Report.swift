@@ -13,7 +13,7 @@ enum Report: Hashable {
         switch self {
         case .month(let key): tr("Monthly Report · \(monthTitle(key))")
         case .season(let season): tr("Season Report · \(Month.seasonTitle(season))")
-        case .kids: tr("Kids List")
+        case .kids: tr("Athletes List")
         }
     }
 
@@ -23,7 +23,7 @@ enum Report: Hashable {
         case .month(let key): "CoachBoard \(monthTitle(key)).pdf"
         case .season(let season):
             "CoachBoard \(tr("Season \(Month.seasonTitle(season))").replacingOccurrences(of: "/", with: "-")).pdf"
-        case .kids: "CoachBoard \(tr("Kids List")).pdf"
+        case .kids: "CoachBoard \(tr("Athletes List")).pdf"
         }
     }
 
@@ -88,7 +88,7 @@ enum Report: Hashable {
         ])]
 
         let columns: [ReportColumn] = [
-            .init(tr("Kid"), width: nil),
+            .init(tr("Athlete"), width: nil),
             .init(tr("Fee"), width: 100),
             .init(tr("Amount"), width: 56, alignment: .trailing),
             .init(tr("Monthly Fee"), width: 76),
@@ -99,7 +99,7 @@ enum Report: Hashable {
             title: ReportSectionTitle(text: tr("Payments")).block,
             header: ReportRow(columns: columns, cells: columns.map { .text($0.title) }, isHeader: true).block,
             rows: entries.isEmpty
-                ? [ReportNote(text: tr("No kids on this month's list.")).block]
+                ? [ReportNote(text: tr("No athletes on this month's list.")).block]
                 : entries.map { entry in
                     ReportRow(columns: columns, cells: [
                         .text(entry.kid.map { "\($0.flag) \($0.fullName)" } ?? ""),
@@ -112,10 +112,12 @@ enum Report: Hashable {
                 }
         ))
 
+        // The note takes the rest of the A4 page's width, so its lines can be measured.
+        let noteWidth = 595 - 2 * ReportStyle.margin - 120 - 100 - 2 * ReportRow.spacing
         let practiceColumns: [ReportColumn] = [
             .init(tr("Day"), width: 120),
             .init(tr("Practice"), width: 100),
-            .init(tr("Note"), width: nil),
+            .init(tr("Note"), width: noteWidth),
         ]
         sections.append(ReportSection(
             title: ReportSectionTitle(text: tr("Practice · \(held) held · \(missed) missed")).block,
@@ -127,7 +129,7 @@ enum Report: Hashable {
                         .text(ReportData.date(day.day).formatted(.dateTime.weekday(.abbreviated).day().month(.abbreviated).locale(ReportText.locale))),
                         !day.logged ? .text("–") : day.held ? .good(tr("Held")) : .bad(tr("No Practice")),
                         .text(day.note),
-                    ], lines: day.note.isEmpty ? 1 : 2).block
+                    ], lines: ReportRow.lines(["", "", day.note], practiceColumns)).block
                 }
         ))
         return sections
@@ -161,7 +163,7 @@ enum Report: Hashable {
         ])]
 
         let monthWidth: CGFloat = 40
-        let columns: [ReportColumn] = [.init(tr("Kid"), width: nil)]
+        let columns: [ReportColumn] = [.init(tr("Athlete"), width: nil)]
             + months.map { .init(monthShort($0), width: monthWidth, alignment: .center) }
             + [.init(tr("Reg."), width: 48, alignment: .center),
                .init(tr("Paid"), width: 56, alignment: .trailing)]
@@ -238,7 +240,7 @@ enum Report: Hashable {
             return trimmed.isEmpty ? "–" : trimmed
         }
         var sections = [
-            ReportSection(rows: [ReportHeader(kicker: tr("Kids"), title: tr("Kids List"), coach: data.coachName).block]),
+            ReportSection(rows: [ReportHeader(kicker: tr("Athletes"), title: tr("Athletes List"), coach: data.coachName).block]),
             ReportSection(
                 header: ReportRow(columns: columns, cells: columns.map { .text($0.title) }, isHeader: true,
                                   lines: ReportRow.lines(columns.map(\.title), columns)).block,

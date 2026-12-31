@@ -87,7 +87,7 @@ struct BirthdaysWidget: Widget {
                 .containerBackground(for: .widget) { WidgetBackground() }
         }
         .configurationDisplayName("Next Birthdays")
-        .description("The kids who have a birthday coming up.")
+        .description("The young athletes who have a birthday coming up.")
         .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular, .accessoryInline])
     }
 }
@@ -272,7 +272,7 @@ struct PaymentsWidgetView: View {
                     .frame(width: 84, height: 84)
                     VStack(alignment: .leading, spacing: 4) {
                         if snapshot.total == 0 {
-                            Text("No kids on this month's list").font(.subheadline).foregroundStyle(.secondary)
+                            Text("No athletes on this month's list").font(.subheadline).foregroundStyle(.secondary)
                         } else if snapshot.unpaid.isEmpty {
                             Label("Everyone paid", systemImage: "checkmark.circle.fill")
                                 .font(.headline).foregroundStyle(.tint)
@@ -314,7 +314,7 @@ struct PaymentsWidgetView: View {
                         }
                     }
                     .padding(.bottom, 8)
-                Text(snapshot.total > 0 ? stillToPay : String(localized: "No kids on this month's list"))
+                Text(snapshot.total > 0 ? stillToPay : String(localized: "No athletes on this month's list"))
                     .font(.caption.weight(.medium))
                     .foregroundStyle(snapshot.total == 0 ? AnyShapeStyle(.secondary)
                                      : snapshot.unpaid.isEmpty ? AnyShapeStyle(.tint) : AnyShapeStyle(.orange))

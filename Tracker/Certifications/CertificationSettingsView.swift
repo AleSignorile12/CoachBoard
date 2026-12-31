@@ -60,7 +60,7 @@ struct CertificationSettingsView: View {
             } header: {
                 Text("Custom")
             } footer: {
-                Text("Name anything else you want to collect from every kid, like insurance or a federation card. Deleting one keeps its files under each kid's other files.")
+                Text("Name anything else you want to collect from every athlete, like insurance or a federation card. Deleting one keeps its files under each athlete's other files.")
             }
         }
         .navigationTitle("Certificates")

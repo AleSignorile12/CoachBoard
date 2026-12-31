@@ -137,7 +137,7 @@ private struct CoachForm: View {
             Section {
                 ICloudStatusRow()
             } footer: {
-                Text("Kids, payments, files and the practice log are saved in your iCloud and stay in sync on your devices, even if you delete the app.")
+                Text("Athletes, payments, files and the practice log are saved in your iCloud and stay in sync on your devices, even if you delete the app.")
             }
 
             Section {

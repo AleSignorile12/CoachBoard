@@ -29,12 +29,12 @@ struct MacCertificationsView: View {
         NavigationStack {
             VStack(alignment: .leading, spacing: 22) {
                 MacPageHeader(title: "Certifications") {
-                    MacSearchField(prompt: "Search kids", text: $search)
+                    MacSearchField(prompt: "Search athletes", text: $search)
                     MacHeaderButton(title: "Choose which certificates to track", symbol: "slider.horizontal.3", action: openSettings)
                 }
                 stats
                 table
-                Text("Click a kid to add or manage their documents, or click a date to open that document.")
+                Text("Click an athlete to add or manage their documents, or click a date to open that document.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
@@ -64,7 +64,7 @@ struct MacCertificationsView: View {
         MacStatRow {
             let complete = kids.filter(\.certificationsComplete).count
             MacStat(title: "Complete", symbol: "checkmark.seal", value: "\(complete)/\(kids.count)",
-                    detail: String(localized: "kids with every document"), color: .brand,
+                    detail: String(localized: "athletes with every document"), color: .brand,
                     progress: kids.isEmpty ? 0 : Double(complete) / Double(kids.count))
             ForEach(tracked.prefix(4), id: \.self) { kind in
                 MacStat(title: LocalizedStringKey(kind.title), symbol: kind.icon, value: "\(missing(kind))",
@@ -75,7 +75,7 @@ struct MacCertificationsView: View {
 
     private var table: some View {
         Table(rows, selection: $selection, sortOrder: $sortOrder) {
-            TableColumn("Kid", value: \.fullName) { kid in
+            TableColumn("Athlete", value: \.fullName) { kid in
                 MacKidCell(kid: kid)
             }
             .width(min: 170, ideal: 250)
@@ -108,7 +108,7 @@ struct MacCertificationsView: View {
         .overlay {
             if kids.isEmpty {
                 ContentUnavailableView("Nothing to Check Yet", systemImage: "checkmark.seal",
-                                       description: Text("Add kids in the Kids tab and their documents show up here."))
+                                       description: Text("Add athletes in the Athletes tab and their documents show up here."))
             } else if tracked.isEmpty {
                 ContentUnavailableView("No Certificates Tracked", systemImage: "checkmark.seal",
                                        description: Text("Choose what to collect in My Profile › Certificates."))

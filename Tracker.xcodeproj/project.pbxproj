@@ -380,7 +380,7 @@
 				CODE_SIGN_ENTITLEMENTS = Tracker.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = TrackerMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
 				DEVELOPMENT_TEAM = V3VQ48386G;
 				ENABLE_PREVIEWS = YES;
@@ -389,7 +389,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = CoachBoard;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
-				INFOPLIST_KEY_NSCameraUsageDescription = "Tracker uses the camera to take pictures of documents like ID copies and medical certificates.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "CoachBoard uses the camera to take pictures of documents like ID copies and medical certificates.";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "CoachBoard uses Face ID to keep your team's data private.";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "CoachBoard uses the microphone so you can speak into the translator instead of typing.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "CoachBoard turns what you say into text for the translator.";
@@ -400,7 +400,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alessandrosignorile.Tracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -410,6 +410,7 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,6";
+				"WRAPPER_NAME[sdk=macosx*]" = CoachBoard.app;
 			};
 			name = Debug;
 		};
@@ -422,7 +423,7 @@
 				CODE_SIGN_ENTITLEMENTS = Tracker.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = TrackerMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
 				DEVELOPMENT_TEAM = V3VQ48386G;
 				ENABLE_PREVIEWS = YES;
@@ -431,7 +432,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = CoachBoard;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
-				INFOPLIST_KEY_NSCameraUsageDescription = "Tracker uses the camera to take pictures of documents like ID copies and medical certificates.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "CoachBoard uses the camera to take pictures of documents like ID copies and medical certificates.";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "CoachBoard uses Face ID to keep your team's data private.";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "CoachBoard uses the microphone so you can speak into the translator instead of typing.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "CoachBoard turns what you say into text for the translator.";
@@ -442,7 +443,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alessandrosignorile.Tracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -452,6 +453,7 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,6";
+				"WRAPPER_NAME[sdk=macosx*]" = CoachBoard.app;
 			};
 			name = Release;
 		};
@@ -462,7 +464,7 @@
 				CODE_SIGN_ENTITLEMENTS = TrackerWidget.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = TrackerWidgetMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
 				DEVELOPMENT_TEAM = V3VQ48386G;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -473,7 +475,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alessandrosignorile.Tracker.TrackerWidget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -493,7 +495,7 @@
 				CODE_SIGN_ENTITLEMENTS = TrackerWidget.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = TrackerWidgetMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
 				DEVELOPMENT_TEAM = V3VQ48386G;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -504,7 +506,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alessandrosignorile.Tracker.TrackerWidget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;

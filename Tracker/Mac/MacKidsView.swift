@@ -34,14 +34,14 @@ struct MacKidsView: View {
     var body: some View {
         NavigationStack {
             VStack(alignment: .leading, spacing: 22) {
-                MacPageHeader(title: "Kids") {
+                MacPageHeader(title: "Athletes") {
                     MacSearchField(prompt: "Search by name, country or parent", text: $search)
                     MacHeaderButton(title: "Export List", symbol: "doc.text") { modals.present(ExportListSheet()) }
                         .disabled(kids.isEmpty)
-                    MacHeaderButton(title: "Add Kid", symbol: "plus", prominent: true, action: add)
+                    MacHeaderButton(title: "Add Athlete", symbol: "plus", prominent: true, action: add)
                 }
                 MacStatRow {
-                    MacStat(title: "Kids", symbol: "person.3", value: "\(kids.count)",
+                    MacStat(title: "Athletes", symbol: "person.3", value: "\(kids.count)",
                             detail: String(localized: "\(nationalities.count) nationalities"))
                     MacStat(title: "Average Age", symbol: "birthday.cake",
                             value: ages.isEmpty ? "—" : String(format: "%.1f", Double(knownAges.reduce(0, +)) / Double(knownAges.count)),
@@ -54,7 +54,7 @@ struct MacKidsView: View {
             }
             .padding(32)
             .macPage()
-            .navigationTitle("Kids")
+            .navigationTitle("Athletes")
             .macHidesToolbarTitle()
             .navigationBarTitleDisplayMode(.inline)
         }
@@ -108,9 +108,9 @@ struct MacKidsView: View {
                 ContentUnavailableView {
                     Label("Your Team Starts Here", systemImage: "figure.run")
                 } description: {
-                    Text("Add the first kid. Payments, documents and birthdays follow from there.")
+                    Text("Add the first athlete. Payments, documents and birthdays follow from there.")
                 } actions: {
-                    Button("Add Kid", systemImage: "plus", action: add).popButton()
+                    Button("Add Athlete", systemImage: "plus", action: add).popButton()
                 }
             } else if rows.isEmpty {
                 ContentUnavailableView.search(text: search)
@@ -181,7 +181,7 @@ struct MacKidsView: View {
                 .buttonStyle(.borderless)
             }
             Spacer()
-            Text("\(rows.count) of \(kids.count) kids · click a column title to sort")
+            Text("\(rows.count) of \(kids.count) athletes · click a column title to sort")
                 .font(.callout)
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
@@ -255,11 +255,12 @@ struct MacMonthStatus: View {
 
     var body: some View {
         if let entry {
-            Text(entry.paid ? String(localized: "Paid") : String(localized: "Owes \(entry.amount.euros)"))
+            // Unpaid extra charges count too, not just the monthly fee.
+            Text(entry.settled ? String(localized: "Paid") : String(localized: "Owes \((entry.lineTotal - entry.collected).euros)"))
                 .font(.caption.weight(.semibold))
                 .padding(.horizontal, 8).padding(.vertical, 3)
-                .foregroundStyle(entry.paid ? Color.brand : .orange)
-                .background((entry.paid ? Color.brand : .orange).opacity(0.15), in: .capsule)
+                .foregroundStyle(entry.settled ? Color.brand : .orange)
+                .background((entry.settled ? Color.brand : .orange).opacity(0.15), in: .capsule)
         } else {
             Text("—").foregroundStyle(.tertiary)
         }

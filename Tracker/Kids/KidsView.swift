@@ -38,14 +38,14 @@ struct KidsView: View {
                         Label("Your Team Starts Here", systemImage: "figure.run")
                             .symbolEffect(.bounce, options: .repeat(2))
                     } description: {
-                        Text("Add the first kid. Payments, documents and birthdays follow from there.")
+                        Text("Add the first athlete. Payments, documents and birthdays follow from there.")
                     } actions: {
-                        Button("Add Kid", systemImage: "plus", action: add)
+                        Button("Add Athlete", systemImage: "plus", action: add)
                             .popButton()
                     }
                 } else if results.isEmpty {
                     if search.isEmpty {
-                        ContentUnavailableView("No Kids from \(Country.name(nationality ?? ""))", systemImage: "flag")
+                        ContentUnavailableView("No Athletes from \(Country.name(nationality ?? ""))", systemImage: "flag")
                     } else {
                         ContentUnavailableView.search(text: search)
                     }
@@ -55,7 +55,7 @@ struct KidsView: View {
             .sensoryFeedback(.selection, trigger: sort)
             .sensoryFeedback(.selection, trigger: nationality)
             .ambientBackground()
-            .navigationTitle("Kids")
+            .navigationTitle("Athletes")
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) { sortMenu }
                 ToolbarItem(placement: .topBarLeading) {
@@ -63,7 +63,7 @@ struct KidsView: View {
                         .disabled(kids.isEmpty)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button("Add Kid", systemImage: "plus", action: add)
+                    Button("Add Athlete", systemImage: "plus", action: add)
                         .popButton()
                 }
             }
@@ -208,7 +208,7 @@ struct KidProfileSheet: View {
                     .listRowBackground(Color.clear)
                 }
 
-                Section("Kid") {
+                Section("Athlete") {
                     TextField("First Name", text: $kid.firstName)
                         .textContentType(.givenName)
                     TextField("Last Name", text: $kid.lastName)
@@ -258,7 +258,7 @@ struct KidProfileSheet: View {
 
                 if !isNew {
                     Section {
-                        Button("Delete Kid", role: .destructive) { askDelete = true }
+                        Button("Delete Athlete", role: .destructive) { askDelete = true }
                             .frame(maxWidth: .infinity)
                     }
                 }
@@ -268,7 +268,7 @@ struct KidProfileSheet: View {
             .documentPicker(picker) { kind, name, data in
                 context.storeFile(kind, name: name, data: data, kid: kid)
             }
-            .navigationTitle(isNew ? "New Kid" : "Profile")
+            .navigationTitle(isNew ? "New Athlete" : "Profile")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 if isNew {
@@ -289,7 +289,7 @@ struct KidProfileSheet: View {
                 }
             }
             .confirmationDialog("Delete \(kid.fullName)?", isPresented: $askDelete, titleVisibility: .visible) {
-                Button("Delete Kid", role: .destructive) {
+                Button("Delete Athlete", role: .destructive) {
                     deleteOnClose = true
                     close()
                 }

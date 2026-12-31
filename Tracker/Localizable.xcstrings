@@ -299,42 +299,42 @@
     "%lld": {
       "shouldTranslate": false
     },
-    "%lld kids still to pay": {
+    "%lld athletes still to pay": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld Kinder müssen noch zahlen"
+            "value": "%lld Athleten müssen noch zahlen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld niños aún por pagar"
+            "value": "%lld atletas aún por pagar"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld enfants doivent encore payer"
+            "value": "%lld athlètes doivent encore payer"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Još %lld djece treba platiti"
+            "value": "Još %lld sportaša treba platiti"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld bambini devono ancora pagare"
+            "value": "%lld atleti devono ancora pagare"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld crianças ainda por pagar"
+            "value": "%lld atletas ainda por pagar"
           }
         }
       }
@@ -379,82 +379,82 @@
         }
       }
     },
-    "%lld of %lld kids complete": {
+    "%lld of %lld athletes complete": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld von %2$lld Kindern vollständig"
+            "value": "%1$lld von %2$lld Athleten vollständig"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld de %2$lld niños completos"
+            "value": "%1$lld de %2$lld atletas completos"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld enfants sur %2$lld complets"
+            "value": "%1$lld athlètes sur %2$lld complets"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld od %2$lld djece ima sve"
+            "value": "%1$lld od %2$lld sportaša ima sve"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld di %2$lld bambini completi"
+            "value": "%1$lld di %2$lld atleti completi"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld de %2$lld crianças completas"
+            "value": "%1$lld de %2$lld atletas completos"
           }
         }
       }
     },
-    "%lld of %lld kids · click a column title to sort": {
+    "%lld of %lld athletes · click a column title to sort": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld von %2$lld Kindern · zum Sortieren auf einen Spaltentitel klicken"
+            "value": "%1$lld von %2$lld Athleten · zum Sortieren auf einen Spaltentitel klicken"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld de %2$lld niños · haz clic en el título de una columna para ordenar"
+            "value": "%1$lld de %2$lld atletas · haz clic en el título de una columna para ordenar"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld enfants sur %2$lld · cliquez sur le titre d'une colonne pour trier"
+            "value": "%1$lld athlètes sur %2$lld · cliquez sur le titre d'une colonne pour trier"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld od %2$lld djece · klikni naslov stupca za sortiranje"
+            "value": "%1$lld od %2$lld sportaša · klikni naslov stupca za sortiranje"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld di %2$lld bambini · clicca il titolo di una colonna per ordinare"
+            "value": "%1$lld di %2$lld atleti · clicca il titolo di una colonna per ordinare"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld de %2$lld crianças · clique no título de uma coluna para ordenar"
+            "value": "%1$lld de %2$lld atletas · clique no título de uma coluna para ordenar"
           }
         }
       }
@@ -830,6 +830,86 @@
         }
       }
     },
+    "Add Athlete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athlet hinzufügen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir atleta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un athlète"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodaj sportaša"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi atleta"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar atleta"
+          }
+        }
+      }
+    },
+    "Add Athletes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athleten hinzufügen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir atletas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter des athlètes"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodaj sportaše"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi atleti"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar atletas"
+          }
+        }
+      }
+    },
     "Add Charge": {
       "localizations": {
         "de": {
@@ -870,42 +950,42 @@
         }
       }
     },
-    "Add Charge to Selected Kids": {
+    "Add Charge to Selected Athletes": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gebühr für ausgewählte Kinder hinzufügen"
+            "value": "Gebühr für ausgewählte Athleten hinzufügen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadir cargo a los niños seleccionados"
+            "value": "Añadir cargo a los atletas seleccionados"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajouter un frais aux enfants sélectionnés"
+            "value": "Ajouter un frais aux athlètes sélectionnés"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj trošak odabranoj djeci"
+            "value": "Dodaj trošak odabranim sportašima"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi spesa ai bambini selezionati"
+            "value": "Aggiungi spesa agli atleti selezionati"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionar custo às crianças selecionadas"
+            "value": "Adicionar custo aos atletas selecionados"
           }
         }
       }
@@ -1070,86 +1150,6 @@
         }
       }
     },
-    "Add Kid": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kind hinzufügen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Añadir niño"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ajouter un enfant"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dodaj dijete"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aggiungi bambino"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Adicionar criança"
-          }
-        }
-      }
-    },
-    "Add Kids": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinder hinzufügen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Añadir niños"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ajouter des enfants"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dodaj djecu"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aggiungi bambini"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Adicionar crianças"
-          }
-        }
-      }
-    },
     "Add Other File": {
       "localizations": {
         "de": {
@@ -1230,82 +1230,82 @@
         }
       }
     },
-    "Add kids in the Kids tab and their documents show up here.": {
+    "Add athletes in the Athletes tab and their documents show up here.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Füge Kinder im Tab „Kinder“ hinzu, dann erscheinen ihre Dokumente hier."
+            "value": "Füge Athleten im Tab „Athleten“ hinzu, dann erscheinen ihre Dokumente hier."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade niños en la pestaña Niños y sus documentos aparecerán aquí."
+            "value": "Añade atletas en la pestaña Atletas y sus documentos aparecerán aquí."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajoutez des enfants dans l'onglet Enfants et leurs documents apparaîtront ici."
+            "value": "Ajoutez des athlètes dans l'onglet Athlètes et leurs documents apparaîtront ici."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj djecu u kartici Djeca i njihovi će se dokumenti pojaviti ovdje."
+            "value": "Dodaj sportaše u kartici Sportaši i njihovi će se dokumenti pojaviti ovdje."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi i bambini nella scheda Bambini e i loro documenti appariranno qui."
+            "value": "Aggiungi gli atleti nella scheda Atleti e i loro documenti appariranno qui."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adiciona crianças no separador Crianças e os documentos aparecem aqui."
+            "value": "Adiciona atletas no separador Atletas e os documentos aparecem aqui."
           }
         }
       }
     },
-    "Add kids in the Kids tab first.": {
+    "Add athletes in the Athletes tab first.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Füge zuerst Kinder im Tab „Kinder“ hinzu."
+            "value": "Füge zuerst Athleten im Tab „Athleten“ hinzu."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Primero añade niños en la pestaña Niños."
+            "value": "Primero añade atletas en la pestaña Atletas."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajoutez d'abord des enfants dans l'onglet Enfants."
+            "value": "Ajoutez d'abord des athlètes dans l'onglet Athlètes."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najprije dodaj djecu u kartici Djeca."
+            "value": "Najprije dodaj sportaše u kartici Sportaši."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prima aggiungi i bambini nella scheda Bambini."
+            "value": "Prima aggiungi gli atleti nella scheda Atleti."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Primeiro adiciona crianças no separador Crianças."
+            "value": "Primeiro adiciona atletas no separador Atletas."
           }
         }
       }
@@ -1350,122 +1350,122 @@
         }
       }
     },
-    "Add the first kid. Payments, documents and birthdays follow from there.": {
+    "Add the athletes who train in %@ first.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Füge das erste Kind hinzu. Zahlungen, Dokumente und Geburtstage folgen."
+            "value": "Füge zuerst die Athleten hinzu, die im %@ trainieren."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade el primer niño. Pagos, documentos y cumpleaños vienen después."
+            "value": "Primero añade los atletas que entrenan en %@."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajoutez le premier enfant. Paiements, documents et anniversaires suivront."
+            "value": "Ajoutez d'abord les athlètes qui s'entraînent en %@."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj prvo dijete. Plaćanja, dokumenti i rođendani slijede."
+            "value": "Prvo dodaj sportaše koji treniraju u %@."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi il primo bambino. Pagamenti, documenti e compleanni arrivano dopo."
+            "value": "Prima aggiungi gli atleti che si allenano a %@."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adiciona a primeira criança. Pagamentos, documentos e aniversários vêm a seguir."
+            "value": "Adicione primeiro os atletas que treinam em %@."
           }
         }
       }
     },
-    "Add the kids who train in %@ first.": {
+    "Add the athletes who train in %@.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Füge zuerst die Kinder hinzu, die im %@ trainieren."
+            "value": "Füge die Athleten hinzu, die im %@ trainieren."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Primero añade los niños que entrenan en %@."
+            "value": "Añade los atletas que entrenan en %@."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajoutez d'abord les enfants qui s'entraînent en %@."
+            "value": "Ajoutez les athlètes qui s'entraînent en %@."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prvo dodaj djecu koja treniraju u %@."
+            "value": "Dodaj sportaše koji treniraju: %@."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prima aggiungi i bambini che si allenano a %@."
+            "value": "Aggiungi gli atleti che si allenano a %@."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicione primeiro as crianças que treinam em %@."
+            "value": "Adiciona os atletas que treinam em %@."
           }
         }
       }
     },
-    "Add the kids who train in %@.": {
+    "Add the first athlete. Payments, documents and birthdays follow from there.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Füge die Kinder hinzu, die im %@ trainieren."
+            "value": "Füge den ersten Athleten hinzu. Zahlungen, Dokumente und Geburtstage folgen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añade los niños que entrenan en %@."
+            "value": "Añade el primer atleta. Pagos, documentos y cumpleaños vienen después."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajoutez les enfants qui s'entraînent en %@."
+            "value": "Ajoutez le premier athlète. Paiements, documents et anniversaires suivront."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj djecu koja treniraju: %@."
+            "value": "Dodaj prvog sportaša. Plaćanja, dokumenti i rođendani slijede."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi i bambini che si allenano a %@."
+            "value": "Aggiungi il primo atleta. Pagamenti, documenti e compleanni arrivano dopo."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adiciona as crianças que treinam em %@."
+            "value": "Adiciona o primeiro atleta. Pagamentos, documentos e aniversários vêm a seguir."
           }
         }
       }
@@ -1750,42 +1750,42 @@
         }
       }
     },
-    "All your kids are already on %@.": {
+    "All your athletes are already on %@.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alle deine Kinder sind schon im %@."
+            "value": "Alle deine Athleten sind schon im %@."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos tus niños ya están en %@."
+            "value": "Todos tus atletas ya están en %@."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tous vos enfants sont déjà dans %@."
+            "value": "Tous vos athlètes sont déjà dans %@."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sva su tvoja djeca već u %@."
+            "value": "Svi su tvoji sportaši već u %@."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutti i tuoi bambini sono già in %@."
+            "value": "Tutti i tuoi atleti sono già in %@."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todas as tuas crianças já estão em %@."
+            "value": "Todos os teus atletas já estão em %@."
           }
         }
       }
@@ -2066,6 +2066,206 @@
           "stringUnit": {
             "state": "translated",
             "value": "Idioma da app: %@"
+          }
+        }
+      }
+    },
+    "Athlete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athlet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atleta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athlète"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sportaš"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atleta"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atleta"
+          }
+        }
+      }
+    },
+    "Athletes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athleten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atletas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athlètes"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sportaši"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atleti"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atletas"
+          }
+        }
+      }
+    },
+    "Athletes List": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athletenliste"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de atletas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste des athlètes"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Popis sportaša"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elenco atleti"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de atletas"
+          }
+        }
+      }
+    },
+    "Athletes on %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athleten im %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atletas de %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athlètes de %@"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sportaši za %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atleti di %@"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atletas de %@"
+          }
+        }
+      }
+    },
+    "Athletes, payments, files and the practice log are saved in your iCloud and stay in sync on your devices, even if you delete the app.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athleten, Zahlungen, Dateien und das Trainingsprotokoll werden in deiner iCloud gespeichert und bleiben auf deinen Geräten synchron, auch wenn du die App löschst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los atletas, los pagos, los archivos y el registro de entrenamientos se guardan en tu iCloud y se sincronizan en tus dispositivos, aunque elimines la app."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les athlètes, les paiements, les fichiers et le journal d'entraînement sont enregistrés dans votre iCloud et restent synchronisés sur vos appareils, même si vous supprimez l'app."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sportaši, plaćanja, datoteke i dnevnik treninga spremaju se u tvoj iCloud i ostaju usklađeni na tvojim uređajima, čak i ako izbrišeš aplikaciju."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atleti, pagamenti, file e registro allenamenti sono salvati nel tuo iCloud e restano sincronizzati sui tuoi dispositivi, anche se elimini l'app."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os atletas, os pagamentos, os ficheiros e o registo de treinos ficam guardados no teu iCloud e sincronizados nos teus dispositivos, mesmo que apagues a app."
           }
         }
       }
@@ -3310,123 +3510,123 @@
         }
       }
     },
-    "Click a kid to add or manage their documents, or click a date to open that document.": {
+    "Click an athlete to add or manage their documents, or click a date to open that document.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klicke auf ein Kind, um seine Dokumente hinzuzufügen oder zu verwalten, oder auf ein Datum, um das Dokument zu öffnen."
+            "value": "Klicke auf einen Athleten, um seine Dokumente hinzuzufügen oder zu verwalten, oder auf ein Datum, um das Dokument zu öffnen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haz clic en un niño para añadir o gestionar sus documentos, o en una fecha para abrir ese documento."
+            "value": "Haz clic en un atleta para añadir o gestionar sus documentos, o en una fecha para abrir ese documento."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur un enfant pour ajouter ou gérer ses documents, ou sur une date pour ouvrir ce document."
+            "value": "Cliquez sur un athlète pour ajouter ou gérer ses documents, ou sur une date pour ouvrir ce document."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klikni dijete za dodavanje ili uređivanje dokumenata, ili klikni datum da otvoriš taj dokument."
+            "value": "Klikni sportaša za dodavanje ili uređivanje dokumenata, ili klikni datum da otvoriš taj dokument."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clicca un bambino per aggiungere o gestire i suoi documenti, o clicca una data per aprire quel documento."
+            "value": "Clicca un atleta per aggiungere o gestire i suoi documenti, o clicca una data per aprire quel documento."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique numa criança para adicionar ou gerir os documentos, ou numa data para abrir esse documento."
+            "value": "Clique num atleta para adicionar ou gerir os documentos, ou numa data para abrir esse documento."
           }
         }
       }
     },
-    "Click the circle to mark a fee as paid, and a charge to tick it. Right-click rows for more, like a new plan or a charge for several kids at once. Set the plans and amounts in My Profile › Fees.": {
+    "Click the circle to mark a fee as paid, and a charge to tick it. Right-click rows for more, like a new plan or a charge for several athletes at once. Set the plans and amounts in My Profile › Fees.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klicke auf den Kreis, um einen Beitrag als bezahlt zu markieren, und auf eine Gebühr, um sie abzuhaken. Rechtsklick auf Zeilen für mehr, etwa einen anderen Beitrag oder eine Gebühr für mehrere Kinder auf einmal. Beiträge und Beträge unter Mein Profil › Beiträge."
+            "value": "Klicke auf den Kreis, um einen Beitrag als bezahlt zu markieren, und auf eine Gebühr, um sie abzuhaken. Rechtsklick auf Zeilen für mehr, etwa einen anderen Beitrag oder eine Gebühr für mehrere Athleten auf einmal. Beiträge und Beträge unter Mein Profil › Beiträge."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haz clic en el círculo para marcar una cuota como pagada, y en un cargo para marcarlo. Clic derecho en las filas para más, como otra cuota o un cargo para varios niños a la vez. Ajusta cuotas e importes en Mi perfil › Cuotas."
+            "value": "Haz clic en el círculo para marcar una cuota como pagada, y en un cargo para marcarlo. Clic derecho en las filas para más, como otra cuota o un cargo para varios atletas a la vez. Ajusta cuotas e importes en Mi perfil › Cuotas."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur le cercle pour marquer une cotisation comme payée, et sur un frais pour le cocher. Clic droit sur les lignes pour plus, comme une autre cotisation ou un frais pour plusieurs enfants à la fois. Réglez cotisations et montants dans Mon profil › Cotisations."
+            "value": "Cliquez sur le cercle pour marquer une cotisation comme payée, et sur un frais pour le cocher. Clic droit sur les lignes pour plus, comme une autre cotisation ou un frais pour plusieurs athlètes à la fois. Réglez cotisations et montants dans Mon profil › Cotisations."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klikni krug da označiš članarinu kao plaćenu, a trošak da ga označiš. Desni klik na redove za više, npr. drugu članarinu ili trošak za više djece odjednom. Članarine i iznose postavi u Moj profil › Članarine."
+            "value": "Klikni krug da označiš članarinu kao plaćenu, a trošak da ga označiš. Desni klik na redove za više, npr. drugu članarinu ili trošak za više sportaša odjednom. Članarine i iznose postavi u Moj profil › Članarine."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clicca il cerchio per segnare una quota come pagata, e una spesa per spuntarla. Clic destro sulle righe per altro, come cambiare quota o aggiungere una spesa a più bambini insieme. Imposta quote e importi in Il mio profilo › Quote."
+            "value": "Clicca il cerchio per segnare una quota come pagata, e una spesa per spuntarla. Clic destro sulle righe per altro, come cambiare quota o aggiungere una spesa a più atleti insieme. Imposta quote e importi in Il mio profilo › Quote."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique no círculo para marcar uma mensalidade como paga, e num custo para o assinalar. Clique com o botão direito nas linhas para mais, como outra mensalidade ou um custo para várias crianças de uma vez. Defina mensalidades e valores em O meu perfil › Mensalidades."
+            "value": "Clique no círculo para marcar uma mensalidade como paga, e num custo para o assinalar. Clique com o botão direito nas linhas para mais, como outra mensalidade ou um custo para vários atletas de uma vez. Defina mensalidades e valores em O meu perfil › Mensalidades."
           }
         }
       }
     },
-    "Click the circle to mark a kid as paid. Right-click a row for more, like changing the fee for several kids at once. Set the amounts in My Profile › Fees.": {
+    "Click the circle to mark an athlete as paid. Right-click a row for more, like changing the fee for several athletes at once. Set the amounts in My Profile › Fees.": {
       "extractionState": "stale",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klicke auf den Kreis, um ein Kind als bezahlt zu markieren. Rechtsklick auf eine Zeile für mehr, etwa den Beitrag für mehrere Kinder auf einmal ändern. Beträge unter Mein Profil › Beiträge festlegen."
+            "value": "Klicke auf den Kreis, um einen Athleten als bezahlt zu markieren. Rechtsklick auf eine Zeile für mehr, etwa den Beitrag für mehrere Athleten auf einmal ändern. Beträge unter Mein Profil › Beiträge festlegen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haz clic en el círculo para marcar a un niño como pagado. Clic derecho en una fila para más, como cambiar la cuota de varios niños a la vez. Ajusta los importes en Mi perfil › Cuotas."
+            "value": "Haz clic en el círculo para marcar a un atleta como pagado. Clic derecho en una fila para más, como cambiar la cuota de varios atletas a la vez. Ajusta los importes en Mi perfil › Cuotas."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur le cercle pour marquer un enfant comme payé. Clic droit sur une ligne pour plus d'options, comme changer la cotisation de plusieurs enfants à la fois. Réglez les montants dans Mon profil › Cotisations."
+            "value": "Cliquez sur le cercle pour marquer un athlète comme payé. Clic droit sur une ligne pour plus d'options, comme changer la cotisation de plusieurs athlètes à la fois. Réglez les montants dans Mon profil › Cotisations."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klikni krug da označiš da je dijete platilo. Desni klik na red za više, npr. promjenu članarine za više djece odjednom. Iznose postavi u Moj profil › Članarine."
+            "value": "Klikni krug da označiš da je sportaš platio. Desni klik na red za više, npr. promjenu članarine za više sportaša odjednom. Iznose postavi u Moj profil › Članarine."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clicca il cerchio per segnare un bambino come pagato. Clic destro su una riga per altro, come cambiare la quota a più bambini insieme. Imposta gli importi in Il mio profilo › Quote."
+            "value": "Clicca il cerchio per segnare un atleta come pagato. Clic destro su una riga per altro, come cambiare la quota a più atleti insieme. Imposta gli importi in Il mio profilo › Quote."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique no círculo para marcar uma criança como paga. Clique com o botão direito numa linha para mais, como mudar a mensalidade de várias crianças de uma vez. Defina os valores em O meu perfil › Mensalidades."
+            "value": "Clique no círculo para marcar um atleta como pago. Clique com o botão direito numa linha para mais, como mudar a mensalidade de vários atletas de uma vez. Defina os valores em O meu perfil › Mensalidades."
           }
         }
       }
@@ -4432,42 +4632,42 @@
         }
       }
     },
-    "Delete Kid": {
+    "Delete Athlete": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kind löschen"
+            "value": "Athlet löschen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar niño"
+            "value": "Eliminar atleta"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer l'enfant"
+            "value": "Supprimer l'athlète"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izbriši dijete"
+            "value": "Izbriši sportaša"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina bambino"
+            "value": "Elimina atleta"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apagar criança"
+            "value": "Apagar atleta"
           }
         }
       }
@@ -4672,47 +4872,6 @@
         }
       }
     },
-    "Double-click a kid to add or open documents.": {
-      "extractionState": "stale",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doppelklicke auf ein Kind, um Dokumente hinzuzufügen oder zu öffnen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Haz doble clic en un niño para añadir o abrir documentos."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Double-cliquez sur un enfant pour ajouter ou ouvrir ses documents."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dvaput kliknite dijete za dodavanje ili otvaranje dokumenata."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fai doppio clic su un bambino per aggiungere o aprire i documenti."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Faça duplo clique numa criança para adicionar ou abrir documentos."
-          }
-        }
-      }
-    },
     "Double-click a row or use the circle to mark it paid. Right-click for more. Set the amounts in My Profile › Fees.": {
       "extractionState": "stale",
       "localizations": {
@@ -4750,6 +4909,47 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faça duplo clique numa linha ou use o círculo para a marcar como paga. Clique direito para mais. Defina os valores em O meu perfil › Quotas."
+          }
+        }
+      }
+    },
+    "Double-click an athlete to add or open documents.": {
+      "extractionState": "stale",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doppelklicke auf einen Athleten, um Dokumente hinzuzufügen oder zu öffnen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz doble clic en un atleta para añadir o abrir documentos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Double-cliquez sur un athlète pour ajouter ou ouvrir ses documents."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dvaput kliknite sportaša za dodavanje ili otvaranje dokumenata."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fai doppio clic su un atleta per aggiungere o aprire i documenti."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça duplo clique num atleta para adicionar ou abrir documentos."
           }
         }
       }
@@ -4994,42 +5194,42 @@
         }
       }
     },
-    "Each kid gets it as a separate line in %@, ticked on its own when it's paid.": {
+    "Each athlete gets it as a separate line in %@, ticked on its own when it's paid.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jedes Kind bekommt sie als eigene Zeile im %@, abgehakt, sobald sie bezahlt ist."
+            "value": "Jeder Athlet bekommt sie als eigene Zeile im %@, abgehakt, sobald sie bezahlt ist."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada niño lo recibe como línea aparte en %@, que marcas cuando esté pagado."
+            "value": "Cada atleta lo recibe como línea aparte en %@, que marcas cuando esté pagado."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chaque enfant le reçoit comme ligne à part en %@, à cocher une fois payé."
+            "value": "Chaque athlète le reçoit comme ligne à part en %@, à cocher une fois payé."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Svako dijete dobiva ga kao zaseban red u %@, koji označiš kad je plaćen."
+            "value": "Svaki sportaš dobiva ga kao zaseban red u %@, koji označiš kad je plaćen."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ogni bambino la riceve come riga a parte in %@, da spuntare quando è pagata."
+            "value": "Ogni atleta la riceve come riga a parte in %@, da spuntare quando è pagata."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada criança recebe-o como linha à parte em %@, assinalada quando estiver paga."
+            "value": "Cada atleta recebe-o como linha à parte em %@, assinalada quando estiver paga."
           }
         }
       }
@@ -5234,42 +5434,42 @@
         }
       }
     },
-    "Every kid with age, nationality, parents and notes.": {
+    "Every young athlete with age, nationality, parents and notes.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jedes Kind mit Alter, Nationalität, Eltern und Notizen."
+            "value": "Jeder junge Athlet mit Alter, Nationalität, Eltern und Notizen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada niño con edad, nacionalidad, padres y notas."
+            "value": "Cada joven atleta con edad, nacionalidad, padres y notas."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chaque enfant avec son âge, sa nationalité, ses parents et des notes."
+            "value": "Chaque jeune athlète avec son âge, sa nationalité, ses parents et des notes."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Svako dijete s dobi, nacionalnošću, roditeljima i bilješkama."
+            "value": "Svaki mladi sportaš s dobi, nacionalnošću, roditeljima i bilješkama."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ogni bambino con età, nazionalità, genitori e note."
+            "value": "Ogni giovane atleta con età, nazionalità, genitori e note."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cada criança com idade, nacionalidade, encarregados e notas."
+            "value": "Cada jovem atleta com idade, nacionalidade, encarregados e notas."
           }
         }
       }
@@ -6594,206 +6794,6 @@
         }
       }
     },
-    "Kid": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kind"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Niño"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enfant"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dijete"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bambino"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Criança"
-          }
-        }
-      }
-    },
-    "Kids": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinder"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Niños"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enfants"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Djeca"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bambini"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Crianças"
-          }
-        }
-      }
-    },
-    "Kids List": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinderliste"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lista de niños"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liste des enfants"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Popis djece"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elenco bambini"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lista de crianças"
-          }
-        }
-      }
-    },
-    "Kids on %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinder im %@"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Niños de %@"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enfants de %@"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Djeca za %@"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bambini di %@"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Crianças de %@"
-          }
-        }
-      }
-    },
-    "Kids, payments, files and the practice log are saved in your iCloud and stay in sync on your devices, even if you delete the app.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinder, Zahlungen, Dateien und das Trainingsprotokoll werden in deiner iCloud gespeichert und bleiben auf deinen Geräten synchron, auch wenn du die App löschst."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Los niños, los pagos, los archivos y el registro de entrenamientos se guardan en tu iCloud y se sincronizan en tus dispositivos, aunque elimines la app."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les enfants, les paiements, les fichiers et le journal d'entraînement sont enregistrés dans votre iCloud et restent synchronisés sur vos appareils, même si vous supprimez l'app."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Djeca, plaćanja, datoteke i dnevnik treninga spremaju se u tvoj iCloud i ostaju usklađeni na tvojim uređajima, čak i ako izbrišeš aplikaciju."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bambini, pagamenti, file e registro allenamenti sono salvati nel tuo iCloud e restano sincronizzati sui tuoi dispositivi, anche se elimini l'app."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As crianças, os pagamentos, os ficheiros e o registo de treinos ficam guardados no teu iCloud e sincronizados nos teus dispositivos, mesmo que apagues a app."
-          }
-        }
-      }
-    },
     "Kit": {
       "localizations": {
         "de": {
@@ -7794,42 +7794,42 @@
         }
       }
     },
-    "Name anything else you want to collect from every kid, like insurance or a federation card. Deleting one keeps its files under each kid's other files.": {
+    "Name anything else you want to collect from every athlete, like insurance or a federation card. Deleting one keeps its files under each athlete's other files.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Benenne alles andere, was du von jedem Kind sammeln willst, etwa Versicherung oder Verbandsausweis. Beim Löschen bleiben die Dateien bei den anderen Dateien jedes Kindes."
+            "value": "Benenne alles andere, was du von jedem Athleten sammeln willst, etwa Versicherung oder Verbandsausweis. Beim Löschen bleiben die Dateien bei den anderen Dateien jedes Athleten."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pon nombre a cualquier otra cosa que quieras recoger de cada niño, como el seguro o la ficha federativa. Si lo eliminas, sus archivos se quedan entre los demás archivos de cada niño."
+            "value": "Pon nombre a cualquier otra cosa que quieras recoger de cada atleta, como el seguro o la ficha federativa. Si lo eliminas, sus archivos se quedan entre los demás archivos de cada atleta."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nommez tout autre document à collecter pour chaque enfant, comme l'assurance ou la licence. Si vous le supprimez, ses fichiers restent dans les autres fichiers de chaque enfant."
+            "value": "Nommez tout autre document à collecter pour chaque athlète, comme l'assurance ou la licence. Si vous le supprimez, ses fichiers restent dans les autres fichiers de chaque athlète."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imenuj bilo što drugo što prikupljaš od svakog djeteta, npr. osiguranje ili iskaznicu saveza. Ako ga izbrišeš, datoteke ostaju među ostalim datotekama svakog djeteta."
+            "value": "Imenuj bilo što drugo što prikupljaš od svakog sportaša, npr. osiguranje ili iskaznicu saveza. Ako ga izbrišeš, datoteke ostaju među ostalim datotekama svakog sportaša."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dai un nome a qualsiasi altra cosa da raccogliere da ogni bambino, come l'assicurazione o il tesserino federale. Eliminandolo, i file restano tra gli altri file di ogni bambino."
+            "value": "Dai un nome a qualsiasi altra cosa da raccogliere da ogni atleta, come l'assicurazione o il tesserino federale. Eliminandolo, i file restano tra gli altri file di ogni atleta."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dê nome a qualquer outra coisa que queira recolher de cada criança, como o seguro ou o cartão da federação. Ao apagar, os ficheiros ficam nos outros ficheiros de cada criança."
+            "value": "Dê nome a qualquer outra coisa que queira recolher de cada atleta, como o seguro ou o cartão da federação. Ao apagar, os ficheiros ficam nos outros ficheiros de cada atleta."
           }
         }
       }
@@ -8035,6 +8035,46 @@
         }
       }
     },
+    "New Athlete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Athlet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo atleta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel athlète"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novi sportaš"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuovo atleta"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo atleta"
+          }
+        }
+      }
+    },
     "New Fee": {
       "localizations": {
         "de": {
@@ -8071,46 +8111,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nova mensalidade"
-          }
-        }
-      }
-    },
-    "New Kid": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neues Kind"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuevo niño"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nouvel enfant"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Novo dijete"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuovo bambino"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nova criança"
           }
         }
       }
@@ -8316,6 +8316,126 @@
         }
       }
     },
+    "No Athletes This Month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Athleten in diesem Monat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin atletas este mes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun athlète ce mois-ci"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nema sportaša ovaj mjesec"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun atleta questo mese"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem atletas este mês"
+          }
+        }
+      }
+    },
+    "No Athletes Yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Athleten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay atletas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore d'athlètes"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Još nema sportaša"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancora nessun atleta"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem atletas"
+          }
+        }
+      }
+    },
+    "No Athletes from %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Athleten aus %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún atleta de %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun athlète de : %@"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nema sportaša iz zemlje: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun atleta da: %@"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum atleta de %@"
+          }
+        }
+      }
+    },
     "No Certificates Tracked": {
       "localizations": {
         "de": {
@@ -8436,126 +8556,6 @@
         }
       }
     },
-    "No Kids This Month": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Kinder in diesem Monat"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sin niños este mes"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aucun enfant ce mois-ci"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nema djece ovaj mjesec"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nessun bambino questo mese"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sem crianças este mês"
-          }
-        }
-      }
-    },
-    "No Kids Yet": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Noch keine Kinder"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aún no hay niños"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pas encore d'enfants"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Još nema djece"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ancora nessun bambino"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ainda sem crianças"
-          }
-        }
-      }
-    },
-    "No Kids from %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Kinder aus %@"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ningún niño de %@"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aucun enfant de : %@"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nema djece iz zemlje: %@"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nessun bambino da: %@"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nenhuma criança de %@"
-          }
-        }
-      }
-    },
     "No Practice": {
       "localizations": {
         "de": {
@@ -8636,6 +8636,86 @@
         }
       }
     },
+    "No athletes on this month's list.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Athleten auf der Liste dieses Monats."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay atletas en la lista de este mes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun athlète sur la liste de ce mois-ci."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nema sportaša na popisu ovog mjeseca."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun atleta nella lista di questo mese."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum atleta na lista deste mês."
+          }
+        }
+      }
+    },
+    "No athletes yet.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Athleten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay atletas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore d’athlètes."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Još nema sportaša."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancora nessun atleta."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem atletas."
+          }
+        }
+      }
+    },
     "No birthdays this month.": {
       "localizations": {
         "de": {
@@ -8712,86 +8792,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ainda não escolheste dias"
-          }
-        }
-      }
-    },
-    "No kids on this month's list.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Kinder auf der Liste dieses Monats."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No hay niños en la lista de este mes."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aucun enfant sur la liste de ce mois-ci."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nema djece na popisu ovog mjeseca."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nessun bambino nella lista di questo mese."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nenhuma criança na lista deste mês."
-          }
-        }
-      }
-    },
-    "No kids yet.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Noch keine Kinder."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aún no hay niños."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pas encore d’enfants."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Još nema djece."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ancora nessun bambino."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ainda sem crianças."
           }
         }
       }
@@ -9717,6 +9717,46 @@
         }
       }
     },
+    "Open Athletes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athleten öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir atletas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les athlètes"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvori sportaše"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri atleti"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir atletas"
+          }
+        }
+      }
+    },
     "Open Certifications": {
       "localizations": {
         "de": {
@@ -9793,46 +9833,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abrir documentos"
-          }
-        }
-      }
-    },
-    "Open Kids": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinder öffnen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abrir niños"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ouvrir les enfants"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Otvori djecu"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Apri bambini"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abrir crianças"
           }
         }
       }
@@ -10437,42 +10437,42 @@
         }
       }
     },
-    "Pick a plan for each kid in Payments; the first one is used for new kids. Quarterly and yearly plans are charged in the first month of each quarter or of the season, and the months in between show nothing to pay.": {
+    "Pick a plan for each athlete in Payments; the first one is used for new athletes. Quarterly and yearly plans are charged in the first month of each quarter or of the season, and the months in between show nothing to pay.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wähle unter Zahlungen für jedes Kind einen Beitrag; der erste gilt für neue Kinder. Vierteljährliche und jährliche Beiträge sind im ersten Monat jedes Quartals oder der Saison fällig, in den Monaten dazwischen ist nichts zu zahlen."
+            "value": "Wähle unter Zahlungen für jeden Athleten einen Beitrag; der erste gilt für neue Athleten. Vierteljährliche und jährliche Beiträge sind im ersten Monat jedes Quartals oder der Saison fällig, in den Monaten dazwischen ist nichts zu zahlen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige una cuota para cada niño en Pagos; la primera se usa para los niños nuevos. Las cuotas trimestrales y anuales se cobran el primer mes de cada trimestre o de la temporada, y los meses intermedios no hay nada que pagar."
+            "value": "Elige una cuota para cada atleta en Pagos; la primera se usa para los atletas nuevos. Las cuotas trimestrales y anuales se cobran el primer mes de cada trimestre o de la temporada, y los meses intermedios no hay nada que pagar."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez une cotisation pour chaque enfant dans Paiements ; la première sert aux nouveaux enfants. Les cotisations trimestrielles et annuelles sont dues le premier mois de chaque trimestre ou de la saison, et les mois entre deux il n'y a rien à payer."
+            "value": "Choisissez une cotisation pour chaque athlète dans Paiements ; la première sert aux nouveaux athlètes. Les cotisations trimestrielles et annuelles sont dues le premier mois de chaque trimestre ou de la saison, et les mois entre deux il n'y a rien à payer."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odaberi članarinu za svako dijete u Plaćanjima; prva vrijedi za novu djecu. Tromjesečne i godišnje članarine naplaćuju se u prvom mjesecu svakog tromjesečja ili sezone, a u mjesecima između nema ništa za platiti."
+            "value": "Odaberi članarinu za svakog sportaša u Plaćanjima; prva vrijedi za nove sportaše. Tromjesečne i godišnje članarine naplaćuju se u prvom mjesecu svakog tromjesečja ili sezone, a u mjesecima između nema ništa za platiti."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli una quota per ogni bambino in Pagamenti; la prima vale per i nuovi bambini. Le quote trimestrali e annuali si pagano nel primo mese di ogni trimestre o della stagione, e nei mesi in mezzo non c'è nulla da pagare."
+            "value": "Scegli una quota per ogni atleta in Pagamenti; la prima vale per i nuovi atleti. Le quote trimestrali e annuali si pagano nel primo mese di ogni trimestre o della stagione, e nei mesi in mezzo non c'è nulla da pagare."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha uma mensalidade para cada criança em Pagamentos; a primeira é usada para crianças novas. As mensalidades trimestrais e anuais são cobradas no primeiro mês de cada trimestre ou da época, e nos meses intermédios não há nada a pagar."
+            "value": "Escolha uma mensalidade para cada atleta em Pagamentos; a primeira é usada para atletas novos. As mensalidades trimestrais e anuais são cobradas no primeiro mês de cada trimestre ou da época, e nos meses intermédios não há nada a pagar."
           }
         }
       }
@@ -10517,83 +10517,83 @@
         }
       }
     },
-    "Pick the fee for each kid in Payments by tapping it under their name.": {
+    "Pick the fee for each athlete in Payments by tapping it under their name.": {
       "extractionState": "stale",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wähle den Beitrag jedes Kindes unter Zahlungen, indem du unter seinem Namen darauf tippst."
+            "value": "Wähle den Beitrag jedes Athleten unter Zahlungen, indem du unter seinem Namen darauf tippst."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige la cuota de cada niño en Pagos tocándola debajo de su nombre."
+            "value": "Elige la cuota de cada atleta en Pagos tocándola debajo de su nombre."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez la cotisation de chaque enfant dans Paiements en la touchant sous son nom."
+            "value": "Choisissez la cotisation de chaque athlète dans Paiements en la touchant sous son nom."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Članarinu svakog djeteta odaberi u Plaćanjima dodirom ispod njegova imena."
+            "value": "Članarinu svakog sportaša odaberi u Plaćanjima dodirom ispod njegova imena."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli la quota di ogni bambino in Pagamenti toccandola sotto il suo nome."
+            "value": "Scegli la quota di ogni atleta in Pagamenti toccandola sotto il suo nome."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolhe a mensalidade de cada criança em Pagamentos tocando nela por baixo do nome."
+            "value": "Escolhe a mensalidade de cada atleta em Pagamentos tocando nela por baixo do nome."
           }
         }
       }
     },
-    "Pick yours and the one the kids speak. The translator knows 59 and works offline once a language is downloaded.": {
+    "Pick yours and the one the athletes speak. The translator knows 59 and works offline once a language is downloaded.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wähle deine und die der Kinder. Der Übersetzer kennt 59 und funktioniert offline, sobald eine Sprache geladen ist."
+            "value": "Wähle deine und die der Athleten. Der Übersetzer kennt 59 und funktioniert offline, sobald eine Sprache geladen ist."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige el tuyo y el de los niños. El traductor conoce 59 y funciona sin conexión una vez descargado el idioma."
+            "value": "Elige el tuyo y el de los atletas. El traductor conoce 59 y funciona sin conexión una vez descargado el idioma."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez la vôtre et celle des enfants. Le traducteur en connaît 59 et fonctionne hors ligne une fois la langue téléchargée."
+            "value": "Choisissez la vôtre et celle des athlètes. Le traducteur en connaît 59 et fonctionne hors ligne une fois la langue téléchargée."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odaberi svoj jezik i jezik djece. Prevoditelj zna 59 jezika i radi bez interneta kad preuzmeš jezik."
+            "value": "Odaberi svoj jezik i jezik sportaša. Prevoditelj zna 59 jezika i radi bez interneta kad preuzmeš jezik."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli la tua e quella dei bambini. Il traduttore ne conosce 59 e funziona offline dopo aver scaricato una lingua."
+            "value": "Scegli la tua e quella degli atleti. Il traduttore ne conosce 59 e funziona offline dopo aver scaricato una lingua."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolhe a tua e a das crianças. O tradutor conhece 59 e funciona offline depois de descarregares a língua."
+            "value": "Escolhe a tua e a dos atletas. O tradutor conhece 59 e funciona offline depois de descarregares a língua."
           }
         }
       }
@@ -12280,6 +12280,46 @@
         }
       }
     },
+    "Search athletes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athleten suchen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar atletas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher des athlètes"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pretraži sportaše"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca atleti"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procurar atletas"
+          }
+        }
+      }
+    },
     "Search by name, country or parent": {
       "localizations": {
         "de": {
@@ -12356,46 +12396,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pesquisar moedas"
-          }
-        }
-      }
-    },
-    "Search kids": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinder suchen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Buscar niños"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rechercher des enfants"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pretraži djecu"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cerca bambini"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Procurar crianças"
           }
         }
       }
@@ -13600,82 +13600,82 @@
         }
       }
     },
-    "Talk to every kid in their language, even offline.": {
+    "Talk to every young athlete in their language, even offline.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprich mit jedem Kind in seiner Sprache, auch offline."
+            "value": "Sprich mit jedem jungen Athleten in seiner Sprache, auch offline."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habla con cada niño en su idioma, incluso sin conexión."
+            "value": "Habla con cada joven atleta en su idioma, incluso sin conexión."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parlez à chaque enfant dans sa langue, même hors ligne."
+            "value": "Parlez à chaque jeune athlète dans sa langue, même hors ligne."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Razgovaraj sa svakim djetetom na njegovom jeziku, i bez interneta."
+            "value": "Razgovaraj sa svakim mladim sportašem na njegovom jeziku, i bez interneta."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parla con ogni bambino nella sua lingua, anche offline."
+            "value": "Parla con ogni giovane atleta nella sua lingua, anche offline."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fala com cada criança na sua língua, mesmo offline."
+            "value": "Fala com cada jovem atleta na sua língua, mesmo offline."
           }
         }
       }
     },
-    "Tap Registration when a kid pays it, once per season (%@, %@): a seal with the month it was paid then shows under the fee. Tap it in that month to undo it.": {
+    "Tap Registration when an athlete pays it, once per season (%@, %@): a seal with the month it was paid then shows under the fee. Tap it in that month to undo it.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tippe auf Anmeldung, wenn ein Kind sie bezahlt, einmal pro Saison (%1$@, %2$@): Unter dem Beitrag erscheint ein Siegel mit dem Zahlungsmonat. Tippe in diesem Monat darauf, um es rückgängig zu machen."
+            "value": "Tippe auf Anmeldung, wenn ein Athlet sie bezahlt, einmal pro Saison (%1$@, %2$@): Unter dem Beitrag erscheint ein Siegel mit dem Zahlungsmonat. Tippe in diesem Monat darauf, um es rückgängig zu machen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toca Inscripción cuando un niño la pague, una vez por temporada (%1$@, %2$@): aparece un sello con el mes del pago bajo la cuota. Tócalo en ese mes para deshacerlo."
+            "value": "Toca Inscripción cuando un atleta la pague, una vez por temporada (%1$@, %2$@): aparece un sello con el mes del pago bajo la cuota. Tócalo en ese mes para deshacerlo."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Touchez Inscription quand un enfant la paie, une fois par saison (%1$@, %2$@) : un sceau avec le mois du paiement apparaît sous la cotisation. Touchez-le ce mois-là pour annuler."
+            "value": "Touchez Inscription quand un athlète la paie, une fois par saison (%1$@, %2$@) : un sceau avec le mois du paiement apparaît sous la cotisation. Touchez-le ce mois-là pour annuler."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodirni Upisnina kad je dijete plati, jednom po sezoni (%1$@, %2$@): ispod članarine se pojavi pečat s mjesecom plaćanja. Dodirni ga u tom mjesecu za poništavanje."
+            "value": "Dodirni Upisnina kad je sportaš plati, jednom po sezoni (%1$@, %2$@): ispod članarine se pojavi pečat s mjesecom plaćanja. Dodirni ga u tom mjesecu za poništavanje."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tocca Iscrizione quando un bambino la paga, una volta a stagione (%1$@, %2$@): sotto la quota compare un sigillo con il mese del pagamento. Toccalo in quel mese per annullare."
+            "value": "Tocca Iscrizione quando un atleta la paga, una volta a stagione (%1$@, %2$@): sotto la quota compare un sigillo con il mese del pagamento. Toccalo in quel mese per annullare."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toque em Inscrição quando uma criança a pagar, uma vez por época (%1$@, %2$@): aparece um selo com o mês do pagamento sob a mensalidade. Toque nele nesse mês para anular."
+            "value": "Toque em Inscrição quando um atleta a pagar, uma vez por época (%1$@, %2$@): aparece um selo com o mês do pagamento sob a mensalidade. Toque nele nesse mês para anular."
           }
         }
       }
@@ -13720,83 +13720,83 @@
         }
       }
     },
-    "Tap the circle to mark as paid. Tap the fee to switch between standard and reduced for siblings or friends. Tap Registration when a kid pays the registration, once per season (%@, September to August): a seal with the paid month then appears under the fee. Tap it in the month it was paid to undo it. Swipe to remove a kid from this month. Set the amounts in My Profile › Fees.": {
+    "Tap the circle to mark as paid. Tap the fee to switch between standard and reduced for siblings or friends. Tap Registration when an athlete pays the registration, once per season (%@, September to August): a seal with the paid month then appears under the fee. Tap it in the month it was paid to undo it. Swipe to remove an athlete from this month. Set the amounts in My Profile › Fees.": {
       "extractionState": "stale",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tippe auf den Kreis, um als bezahlt zu markieren. Tippe auf den Beitrag, um zwischen Standard und ermäßigt für Geschwister oder Freunde zu wechseln. Tippe auf Anmeldung, wenn ein Kind die Anmeldegebühr zahlt, einmal pro Saison (%@, September bis August): Unter dem Beitrag erscheint dann ein Siegel mit dem Zahlungsmonat. Tippe es im Zahlungsmonat an, um es rückgängig zu machen. Wische, um ein Kind aus diesem Monat zu entfernen. Die Beträge legst du unter Mein Profil › Beiträge fest."
+            "value": "Tippe auf den Kreis, um als bezahlt zu markieren. Tippe auf den Beitrag, um zwischen Standard und ermäßigt für Geschwister oder Freunde zu wechseln. Tippe auf Anmeldung, wenn ein Athlet die Anmeldegebühr zahlt, einmal pro Saison (%@, September bis August): Unter dem Beitrag erscheint dann ein Siegel mit dem Zahlungsmonat. Tippe es im Zahlungsmonat an, um es rückgängig zu machen. Wische, um einen Athleten aus diesem Monat zu entfernen. Die Beträge legst du unter Mein Profil › Beiträge fest."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toca el círculo para marcar como pagado. Toca la cuota para cambiar entre estándar y reducida para hermanos o amigos. Toca Inscripción cuando un niño pague la inscripción, una vez por temporada (%@, de septiembre a agosto): debajo de la cuota aparece un sello con el mes del pago. Tócalo en el mes en que se pagó para deshacerlo. Desliza para quitar a un niño de este mes. Los importes se fijan en Mi perfil › Cuotas."
+            "value": "Toca el círculo para marcar como pagado. Toca la cuota para cambiar entre estándar y reducida para hermanos o amigos. Toca Inscripción cuando un atleta pague la inscripción, una vez por temporada (%@, de septiembre a agosto): debajo de la cuota aparece un sello con el mes del pago. Tócalo en el mes en que se pagó para deshacerlo. Desliza para quitar a un atleta de este mes. Los importes se fijan en Mi perfil › Cuotas."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Touchez le cercle pour marquer comme payé. Touchez la cotisation pour passer de standard à réduite pour les frères et sœurs ou amis. Touchez Inscription quand un enfant paie l'inscription, une fois par saison (%@, de septembre à août) : un sceau avec le mois du paiement apparaît sous la cotisation. Touchez-le dans le mois du paiement pour annuler. Balayez pour retirer un enfant de ce mois. Les montants se règlent dans Mon profil › Cotisations."
+            "value": "Touchez le cercle pour marquer comme payé. Touchez la cotisation pour passer de standard à réduite pour les frères et sœurs ou amis. Touchez Inscription quand un athlète paie l'inscription, une fois par saison (%@, de septembre à août) : un sceau avec le mois du paiement apparaît sous la cotisation. Touchez-le dans le mois du paiement pour annuler. Balayez pour retirer un athlète de ce mois. Les montants se règlent dans Mon profil › Cotisations."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodirni krug da označiš plaćeno. Dodirni članarinu za prebacivanje između standardne i snižene za braću, sestre ili prijatelje. Dodirni Upisnina kad dijete plati upisninu, jednom po sezoni (%@, od rujna do kolovoza): ispod članarine pojavit će se pečat s mjesecom plaćanja. Dodirni ga u mjesecu plaćanja da poništiš. Povuci za uklanjanje djeteta iz ovog mjeseca. Iznose postavi u Moj profil › Članarine."
+            "value": "Dodirni krug da označiš plaćeno. Dodirni članarinu za prebacivanje između standardne i snižene za braću, sestre ili prijatelje. Dodirni Upisnina kad sportaš plati upisninu, jednom po sezoni (%@, od rujna do kolovoza): ispod članarine pojavit će se pečat s mjesecom plaćanja. Dodirni ga u mjesecu plaćanja da poništiš. Povuci za uklanjanje sportaša iz ovog mjeseca. Iznose postavi u Moj profil › Članarine."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tocca il cerchio per segnare come pagato. Tocca la quota per passare da standard a ridotta per fratelli o amici. Tocca Iscrizione quando un bambino paga l'iscrizione, una volta per stagione (%@, da settembre ad agosto): sotto la quota compare un sigillo con il mese del pagamento. Toccalo nel mese in cui è stata pagata per annullarla. Scorri per togliere un bambino da questo mese. Gli importi si impostano in Il mio profilo › Quote."
+            "value": "Tocca il cerchio per segnare come pagato. Tocca la quota per passare da standard a ridotta per fratelli o amici. Tocca Iscrizione quando un atleta paga l'iscrizione, una volta per stagione (%@, da settembre ad agosto): sotto la quota compare un sigillo con il mese del pagamento. Toccalo nel mese in cui è stata pagata per annullarla. Scorri per togliere un atleta da questo mese. Gli importi si impostano in Il mio profilo › Quote."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toca no círculo para marcar como pago. Toca na mensalidade para alternar entre normal e reduzida para irmãos ou amigos. Toca em Inscrição quando uma criança pagar a inscrição, uma vez por época (%@, de setembro a agosto): aparece um selo com o mês do pagamento por baixo da mensalidade. Toca nele no mês em que foi paga para anular. Desliza para retirar uma criança deste mês. Os valores definem-se em O meu perfil › Mensalidades."
+            "value": "Toca no círculo para marcar como pago. Toca na mensalidade para alternar entre normal e reduzida para irmãos ou amigos. Toca em Inscrição quando um atleta pagar a inscrição, uma vez por época (%@, de setembro a agosto): aparece um selo com o mês do pagamento por baixo da mensalidade. Toca nele no mês em que foi paga para anular. Desliza para retirar um atleta deste mês. Os valores definem-se em O meu perfil › Mensalidades."
           }
         }
       }
     },
-    "Tap the circle to mark the fee as paid, and tap the fee to pick another plan. Extra charges sit under the fee and are ticked on their own. Swipe to remove a kid from this month. Set the plans and amounts in My Profile › Fees.": {
+    "Tap the circle to mark the fee as paid, and tap the fee to pick another plan. Extra charges sit under the fee and are ticked on their own. Swipe to remove an athlete from this month. Set the plans and amounts in My Profile › Fees.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tippe auf den Kreis, um den Beitrag als bezahlt zu markieren, und auf den Beitrag, um einen anderen zu wählen. Zusätzliche Gebühren stehen darunter und werden einzeln abgehakt. Wische, um ein Kind aus diesem Monat zu entfernen. Beiträge und Beträge unter Mein Profil › Beiträge."
+            "value": "Tippe auf den Kreis, um den Beitrag als bezahlt zu markieren, und auf den Beitrag, um einen anderen zu wählen. Zusätzliche Gebühren stehen darunter und werden einzeln abgehakt. Wische, um einen Athleten aus diesem Monat zu entfernen. Beiträge und Beträge unter Mein Profil › Beiträge."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toca el círculo para marcar la cuota como pagada, y toca la cuota para elegir otra. Los cargos extra están bajo la cuota y se marcan aparte. Desliza para quitar a un niño de este mes. Ajusta cuotas e importes en Mi perfil › Cuotas."
+            "value": "Toca el círculo para marcar la cuota como pagada, y toca la cuota para elegir otra. Los cargos extra están bajo la cuota y se marcan aparte. Desliza para quitar a un atleta de este mes. Ajusta cuotas e importes en Mi perfil › Cuotas."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Touchez le cercle pour marquer la cotisation comme payée, et touchez la cotisation pour en choisir une autre. Les frais supplémentaires sont sous la cotisation et se cochent à part. Balayez pour retirer un enfant de ce mois. Réglez cotisations et montants dans Mon profil › Cotisations."
+            "value": "Touchez le cercle pour marquer la cotisation comme payée, et touchez la cotisation pour en choisir une autre. Les frais supplémentaires sont sous la cotisation et se cochent à part. Balayez pour retirer un athlète de ce mois. Réglez cotisations et montants dans Mon profil › Cotisations."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodirni krug da označiš članarinu kao plaćenu, a dodirni članarinu za odabir druge. Dodatni troškovi su ispod članarine i označavaju se zasebno. Povuci za uklanjanje djeteta iz ovog mjeseca. Članarine i iznose postavi u Moj profil › Članarine."
+            "value": "Dodirni krug da označiš članarinu kao plaćenu, a dodirni članarinu za odabir druge. Dodatni troškovi su ispod članarine i označavaju se zasebno. Povuci za uklanjanje sportaša iz ovog mjeseca. Članarine i iznose postavi u Moj profil › Članarine."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tocca il cerchio per segnare la quota come pagata, e tocca la quota per sceglierne un'altra. Le spese extra stanno sotto la quota e si spuntano a parte. Scorri per togliere un bambino da questo mese. Imposta quote e importi in Il mio profilo › Quote."
+            "value": "Tocca il cerchio per segnare la quota come pagata, e tocca la quota per sceglierne un'altra. Le spese extra stanno sotto la quota e si spuntano a parte. Scorri per togliere un atleta da questo mese. Imposta quote e importi in Il mio profilo › Quote."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toque no círculo para marcar a mensalidade como paga, e toque na mensalidade para escolher outra. Os custos extra ficam por baixo e assinalam-se à parte. Deslize para remover uma criança deste mês. Defina mensalidades e valores em O meu perfil › Mensalidades."
+            "value": "Toque no círculo para marcar a mensalidade como paga, e toque na mensalidade para escolher outra. Os custos extra ficam por baixo e assinalam-se à parte. Deslize para remover um atleta deste mês. Defina mensalidades e valores em O meu perfil › Mensalidades."
           }
         }
       }
@@ -14001,42 +14001,42 @@
         }
       }
     },
-    "The kids speak": {
+    "The athletes speak": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Die Kinder sprechen"
+            "value": "Die Athleten sprechen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los niños hablan"
+            "value": "Los atletas hablan"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les enfants parlent"
+            "value": "Les athlètes parlent"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Djeca govore"
+            "value": "Sportaši govore"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "I bambini parlano"
+            "value": "Gli atleti parlano"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As crianças falam"
+            "value": "Os atletas falam"
           }
         }
       }
@@ -15805,6 +15805,46 @@
         }
       }
     },
+    "athletes with every document": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Athleten mit allen Dokumenten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "atletas con todos los documentos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "athlètes avec tous les documents"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sportaša sa svim dokumentima"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "atleti con tutti i documenti"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "atletas com todos os documentos"
+          }
+        }
+      }
+    },
     "from %lld to %lld years": {
       "localizations": {
         "de": {
@@ -15881,46 +15921,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sincronização iCloud"
-          }
-        }
-      }
-    },
-    "kids with every document": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kinder mit allen Dokumenten"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "niños con todos los documentos"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "enfants avec tous les documents"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "djece sa svim dokumentima"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "bambini con tutti i documenti"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "crianças com todos os documentos"
           }
         }
       }

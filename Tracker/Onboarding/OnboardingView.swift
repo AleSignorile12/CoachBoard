@@ -48,7 +48,7 @@ struct OnboardingView: View {
                                 .frame(maxWidth: .infinity)
                         }
                         .scrollBounceBehavior(.basedOnSize)
-                        .scrollDismissesKeyboard(.interactively)
+                        .scrollDismissesKeyboard(.immediately)
                         .frame(width: geometry.size.width)
                         // The neighbours fade a little as they slide out, so the current page stands out.
                         .opacity(item == step ? 1 : 0.3)
@@ -135,13 +135,13 @@ struct OnboardingView: View {
             }
             VStack(alignment: .leading, spacing: 24) {
                 FeatureRow(symbol: "person.3.fill", title: "Your Team",
-                           text: "Every kid with age, nationality, parents and notes.")
+                           text: "Every young athlete with age, nationality, parents and notes.")
                 FeatureRow(symbol: Money.icon + ".fill", title: "Payments",
                            text: "Monthly fees and registrations, month by month.")
                 FeatureRow(symbol: "checkmark.seal.fill", title: "Documents",
                            text: "Medical certificates and IDs, always with you.")
                 FeatureRow(symbol: "translate", title: "Translator",
-                           text: "Talk to every kid in their language, even offline.")
+                           text: "Talk to every young athlete in their language, even offline.")
             }
         }
     }
@@ -183,11 +183,11 @@ struct OnboardingView: View {
     private var languages: some View {
         VStack(spacing: 28) {
             StepHeader(symbol: "translate", title: "Which languages?",
-                       text: "Pick yours and the one the kids speak. The translator knows 59 and works offline once a language is downloaded.")
+                       text: "Pick yours and the one the athletes speak. The translator knows 59 and works offline once a language is downloaded.")
             VStack(spacing: 0) {
                 languageRow("You speak", source, side: .source)
                 Divider().padding(.leading, 16)
-                languageRow("The kids speak", target, side: .target)
+                languageRow("The athletes speak", target, side: .target)
             }
             .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 26))
         }

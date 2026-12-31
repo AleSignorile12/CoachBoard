@@ -46,9 +46,9 @@ struct PaymentsView: View {
                         Text("\(monthEntries.filter(\.settled).count) of \(monthEntries.count) paid")
                     } footer: {
                         VStack(alignment: .leading, spacing: 6) {
-                            Text("Tap the circle to mark the fee as paid, and tap the fee to pick another plan. Extra charges sit under the fee and are ticked on their own. Swipe to remove a kid from this month. Set the plans and amounts in My Profile › Fees.")
+                            Text("Tap the circle to mark the fee as paid, and tap the fee to pick another plan. Extra charges sit under the fee and are ticked on their own. Swipe to remove an athlete from this month. Set the plans and amounts in My Profile › Fees.")
                             if settings.registrationOn {
-                                Text("Tap Registration when a kid pays it, once per season (\(Month.seasonTitle(Month.season(month))), \(SeasonSettings.monthsTitle)): a seal with the month it was paid then shows under the fee. Tap it in that month to undo it.")
+                                Text("Tap Registration when an athlete pays it, once per season (\(Month.seasonTitle(Month.season(month))), \(SeasonSettings.monthsTitle)): a seal with the month it was paid then shows under the fee. Tap it in that month to undo it.")
                             }
                         }
                     }
@@ -86,7 +86,7 @@ struct PaymentsView: View {
                         .disabled(monthEntries.isEmpty)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button("Add Kids", systemImage: "person.badge.plus") { showAdd = true }
+                    Button("Add Athletes", systemImage: "person.badge.plus") { showAdd = true }
                         .popButton()
                 }
             }
@@ -155,15 +155,15 @@ struct PaymentsView: View {
 
     private var emptyState: some View {
         ContentUnavailableView {
-            Label("No Kids This Month", systemImage: Money.icon)
+            Label("No Athletes This Month", systemImage: Money.icon)
         } description: {
-            Text("Add the kids who train in \(Month.title(month)).")
+            Text("Add the athletes who train in \(Month.title(month)).")
         } actions: {
             if let templateMonth {
                 Button("Copy \(Month.title(templateMonth))", systemImage: "doc.on.doc") { copy(from: templateMonth) }
                     .buttonStyle(.glassProminent)
             }
-            Button("Add Kids", systemImage: "person.badge.plus") { showAdd = true }
+            Button("Add Athletes", systemImage: "person.badge.plus") { showAdd = true }
                 .buttonStyle(.glass)
         }
     }
@@ -471,9 +471,9 @@ struct AddToMonthSheet: View {
             .overlay {
                 if available.isEmpty {
                     ContentUnavailableView(
-                        kids.isEmpty ? "No Kids Yet" : "Everyone's In",
+                        kids.isEmpty ? "No Athletes Yet" : "Everyone's In",
                         systemImage: "person.3",
-                        description: Text(kids.isEmpty ? "Add kids in the Kids tab first." : "All your kids are already on \(Month.title(month)).")
+                        description: Text(kids.isEmpty ? "Add athletes in the Athletes tab first." : "All your athletes are already on \(Month.title(month)).")
                     )
                 }
             }

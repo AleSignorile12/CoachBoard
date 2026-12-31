@@ -93,7 +93,7 @@ struct ExportListSheet: View {
                     }
                 } header: {
                     HStack {
-                        Text("Kids")
+                        Text("Athletes")
                         Text(verbatim: "\(chosen.count)/\(kids.count)").monospacedDigit()
                         Spacer()
                         Button(excluded.isEmpty ? "Select None" : "Select All") {

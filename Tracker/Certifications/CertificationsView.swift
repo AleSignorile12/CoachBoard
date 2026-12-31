@@ -15,7 +15,7 @@ struct CertificationsView: View {
                 if !kids.isEmpty {
                     Section {
                         VStack(alignment: .leading, spacing: 8) {
-                            Text("\(completeCount) of \(kids.count) kids complete")
+                            Text("\(completeCount) of \(kids.count) athletes complete")
                                 .font(.headline)
                             ProgressView(value: Double(completeCount), total: Double(kids.count))
                                 .tint(Color.brand)
@@ -35,7 +35,7 @@ struct CertificationsView: View {
             .overlay {
                 if kids.isEmpty {
                     ContentUnavailableView("Nothing to Check Yet", systemImage: "checkmark.seal",
-                                           description: Text("Add kids in the Kids tab and their documents show up here."))
+                                           description: Text("Add athletes in the Athletes tab and their documents show up here."))
                 }
             }
             .ambientBackground()

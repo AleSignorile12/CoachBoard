@@ -36,7 +36,7 @@ struct FeeSettingsView: View {
             } header: {
                 Text("Fee Plans")
             } footer: {
-                Text("Pick a plan for each kid in Payments; the first one is used for new kids. Quarterly and yearly plans are charged in the first month of each quarter or of the season, and the months in between show nothing to pay.")
+                Text("Pick a plan for each athlete in Payments; the first one is used for new athletes. Quarterly and yearly plans are charged in the first month of each quarter or of the season, and the months in between show nothing to pay.")
             }
 
             Section {

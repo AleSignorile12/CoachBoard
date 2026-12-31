@@ -1,0 +1,161 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "extended-srgb:0.96863,0.98039,0.98431,1.00000",
+          "extended-srgb:0.78824,0.85490,0.89020,1.00000"
+        ]
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "extended-srgb:0.05882,0.14118,0.24314,1.00000",
+          "extended-srgb:0.03922,0.04314,0.07059,1.00000"
+        ]
+      }
+    },
+    {
+      "appearance": "tinted",
+      "value": {
+        "solid": "extended-srgb:0.03137,0.03137,0.03137,1.00000"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Sound Rays",
+      "layers": [
+        {
+          "name": "Sound Rays",
+          "image-name-specializations": [
+            {
+              "value": "rays-light.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "rays-dark.svg"
+            },
+            {
+              "appearance": "tinted",
+              "value": "rays-tinted.svg"
+            }
+          ],
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.22
+      },
+      "specular": true
+    },
+    {
+      "name": "Whistle Details",
+      "layers": [
+        {
+          "name": "Whistle Details",
+          "image-name-specializations": [
+            {
+              "value": "whistle-details-light.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "whistle-details-dark.svg"
+            },
+            {
+              "appearance": "tinted",
+              "value": "whistle-details-tinted.svg"
+            }
+          ],
+          "glass": false
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.15
+      },
+      "specular": true
+    },
+    {
+      "name": "Whistle Body",
+      "layers": [
+        {
+          "name": "Whistle Body",
+          "image-name-specializations": [
+            {
+              "value": "whistle-body-light.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "whistle-body-dark.svg"
+            },
+            {
+              "appearance": "tinted",
+              "value": "whistle-body-tinted.svg"
+            }
+          ],
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.45
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.0
+      }
+    },
+    {
+      "name": "Lanyard & Ring",
+      "layers": [
+        {
+          "name": "Ring",
+          "image-name-specializations": [
+            {
+              "value": "ring-light.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "ring-dark.svg"
+            },
+            {
+              "appearance": "tinted",
+              "value": "ring-tinted.svg"
+            }
+          ],
+          "glass": true
+        },
+        {
+          "name": "Lanyard",
+          "image-name-specializations": [
+            {
+              "value": "lanyard-light.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "lanyard-dark.svg"
+            },
+            {
+              "appearance": "tinted",
+              "value": "lanyard-tinted.svg"
+            }
+          ],
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.25
+      },
+      "specular": true
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

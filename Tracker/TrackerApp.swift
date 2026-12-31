@@ -81,7 +81,7 @@ private struct RootView: View {
 #else
         TabView {
             Tab("Translator", systemImage: "translate") { TranslatorView() }
-            Tab("Kids", systemImage: "person.3") { KidsView() }
+            Tab("Athletes", systemImage: "person.3") { KidsView() }
             Tab("Payments", systemImage: Money.icon) { PaymentsView() }
             Tab("Certifications", systemImage: "checkmark.seal") { CertificationsView() }
         }

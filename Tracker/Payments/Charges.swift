@@ -134,7 +134,7 @@ struct AddChargeSheet: View {
                         }
                     } header: {
                         HStack {
-                            Text("Kids on \(Month.title(month))")
+                            Text("Athletes on \(Month.title(month))")
                             Spacer()
                             Button(selection.count == monthEntries.count ? "Select None" : "Select All") {
                                 selection = selection.count == monthEntries.count ? [] : Set(monthEntries.map(\.persistentModelID))
@@ -143,14 +143,14 @@ struct AddChargeSheet: View {
                             .textCase(nil)
                         }
                     } footer: {
-                        Text("Each kid gets it as a separate line in \(Month.title(month)), ticked on its own when it's paid.")
+                        Text("Each athlete gets it as a separate line in \(Month.title(month)), ticked on its own when it's paid.")
                     }
                 }
             }
             .overlay {
                 if monthEntries.isEmpty {
-                    ContentUnavailableView("No Kids This Month", systemImage: "person.3",
-                                           description: Text("Add the kids who train in \(Month.title(month)) first."))
+                    ContentUnavailableView("No Athletes This Month", systemImage: "person.3",
+                                           description: Text("Add the athletes who train in \(Month.title(month)) first."))
                 }
             }
             .navigationTitle("Add Charge")

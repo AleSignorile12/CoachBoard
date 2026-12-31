@@ -293,7 +293,7 @@ struct PracticeCalendarSheet: View {
                     }
                     .padding(16)
                 }
-                .scrollDismissesKeyboard(.interactively)
+                .scrollDismissesKeyboard(.immediately)
             } else if practiceWeekdays.isEmpty {
                 Spacer(minLength: 0)
                 Text("No Training Days")

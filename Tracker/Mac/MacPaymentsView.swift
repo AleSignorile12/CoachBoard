@@ -36,7 +36,7 @@ struct MacPaymentsView: View {
                     reportMenu
                     MacHeaderButton(title: "Add a one-off charge, like a kit or a tournament", symbol: "tag") { addCharge() }
                         .disabled(monthEntries.isEmpty)
-                    MacHeaderButton(title: "Add Kids", symbol: "person.badge.plus", prominent: true) { addKids() }
+                    MacHeaderButton(title: "Add Athletes", symbol: "person.badge.plus", prominent: true) { addKids() }
                 }
                 monthSwitcher
                 MacStatRow {
@@ -44,7 +44,7 @@ struct MacPaymentsView: View {
                             detail: String(localized: "\(settledCount) of \(monthEntries.count) paid"),
                             color: .brand, progress: total == 0 ? 0 : Double(collected) / Double(total))
                     MacStat(title: "Missing", symbol: "hourglass", value: (total - collected).euros,
-                            detail: String(localized: "\(monthEntries.count - settledCount) kids still to pay"),
+                            detail: String(localized: "\(monthEntries.count - settledCount) athletes still to pay"),
                             color: total == collected ? .secondary : .orange)
                     MacStat(title: "Total", symbol: "sum", value: total.euros, detail: Month.title(month))
                     if settings.registrationOn {
@@ -54,7 +54,7 @@ struct MacPaymentsView: View {
                     }
                 }
                 table
-                Text("Click the circle to mark a fee as paid, and a charge to tick it. Right-click rows for more, like a new plan or a charge for several kids at once. Set the plans and amounts in My Profile › Fees.")
+                Text("Click the circle to mark a fee as paid, and a charge to tick it. Right-click rows for more, like a new plan or a charge for several athletes at once. Set the plans and amounts in My Profile › Fees.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
@@ -79,10 +79,13 @@ struct MacPaymentsView: View {
                         .contentTransition(.symbolEffect(.replace))
                 }
                 .buttonStyle(.plain)
+                // Without text in the first column the table lines up on the next one, and hides this title and
+                // draws its sort arrow over "Athlete".
+                .alignmentGuide(.listRowSeparatorLeading) { $0[.leading] }
                 .accessibilityLabel(entry.paid ? "Paid" : "Not paid")
             }
-            .width(52)
-            TableColumn("Kid", value: \.kidName) { entry in
+            .width(84)
+            TableColumn("Athlete", value: \.kidName) { entry in
                 if let kid = entry.kid { MacKidCell(kid: kid, month: entry.month) }
             }
             .width(min: 130, ideal: 220)
@@ -123,7 +126,7 @@ struct MacPaymentsView: View {
                         Button("\(fee.title) · \(fee.amount.euros)") { chosen.forEach { $0.fee = fee } }
                     }
                 }
-                Button(chosen.count > 1 ? "Add Charge to Selected Kids" : "Add Charge", systemImage: "tag") {
+                Button(chosen.count > 1 ? "Add Charge to Selected Athletes" : "Add Charge", systemImage: "tag") {
                     addCharge(Set(chosen.map(\.persistentModelID)))
                 }
                 Divider()
@@ -136,15 +139,15 @@ struct MacPaymentsView: View {
         .overlay {
             if monthEntries.isEmpty {
                 ContentUnavailableView {
-                    Label("No Kids This Month", systemImage: Money.icon)
+                    Label("No Athletes This Month", systemImage: Money.icon)
                 } description: {
-                    Text("Add the kids who train in \(Month.title(month)).")
+                    Text("Add the athletes who train in \(Month.title(month)).")
                 } actions: {
                     if let templateMonth {
                         Button("Copy \(Month.title(templateMonth))", systemImage: "doc.on.doc") { copy(from: templateMonth) }
                             .buttonStyle(.glassProminent)
                     }
-                    Button("Add Kids", systemImage: "person.badge.plus") { addKids() }
+                    Button("Add Athletes", systemImage: "person.badge.plus") { addKids() }
                         .buttonStyle(.glass)
                 }
             }

@@ -79,7 +79,7 @@ struct TranslatorView: View {
 #endif
             .macSidebarInset(inMacShell)
             .ambientBackground(macWidth: inMacShell ? .infinity : 760)
-            .scrollDismissesKeyboard(.interactively)
+            .scrollDismissesKeyboard(.immediately)
             .navigationTitle("Translator")
 #if targetEnvironment(macCatalyst)
             .macHidesToolbarTitle()

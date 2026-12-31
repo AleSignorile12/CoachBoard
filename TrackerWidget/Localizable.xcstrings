@@ -410,6 +410,46 @@
         }
       }
     },
+    "No athletes on this month's list": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Athleten auf der Liste dieses Monats"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay atletas en la lista de este mes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun athlète sur la liste de ce mois-ci"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nema sportaša na popisu ovog mjeseca"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun atleta nella lista di questo mese"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum atleta na lista deste mês"
+          }
+        }
+      }
+    },
     "No birthdays": {
       "localizations": {
         "de": {
@@ -446,46 +486,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sem aniversários"
-          }
-        }
-      }
-    },
-    "No kids on this month's list": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Kinder auf der Liste dieses Monats"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No hay niños en la lista de este mes"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aucun enfant sur la liste de ce mois-ci"
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nema djece na popisu ovog mjeseca"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nessun bambino nella lista di questo mese"
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nenhuma criança na lista deste mês"
           }
         }
       }
@@ -650,42 +650,42 @@
         }
       }
     },
-    "The kids who have a birthday coming up.": {
+    "The young athletes who have a birthday coming up.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Die Kinder, die bald Geburtstag haben."
+            "value": "Die jungen Athleten, die bald Geburtstag haben."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los niños que cumplen años pronto."
+            "value": "Los jóvenes atletas que cumplen años pronto."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les enfants dont l'anniversaire approche."
+            "value": "Les jeunes athlètes dont l'anniversaire approche."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Djeca kojoj se bliži rođendan."
+            "value": "Mladi sportaši kojima se bliži rođendan."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "I bambini che compiono presto gli anni."
+            "value": "I giovani atleti che compiono presto gli anni."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As crianças que fazem anos em breve."
+            "value": "Os jovens atletas que fazem anos em breve."
           }
         }
       }
